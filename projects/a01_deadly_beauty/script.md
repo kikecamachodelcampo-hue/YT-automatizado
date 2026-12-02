@@ -1,7 +1,7 @@
 # A01 — Beauty Trends That Slowly Killed People
 
 - **Canal:** A, "Historia oscura y absurda" (humor + mascota).
-- **Duración objetivo:** ~10 min. Unas 1.900 palabras a ~190 palabras/min (voz Kokoro a velocidad ~1,1).
+- **Duración objetivo:** 10–20 min (este: ~12 min). Unas 2.200 palabras a ~190 palabras/min (voz Kokoro a velocidad ~1,1).
 - **Miniatura:** mascota sonriente con la cara blanca de plomo y un espejo + texto negro gigante **"pretty deadly"**.
 - **Fórmula:** Kelevin (ver docs/manual-ink.md, secciones 6 y 7). Sin introducción larga, un chiste cada 2–4 frases, CTA dentro de un chiste y escalada hasta el final más fuerte.
 - **Rigor:** solo hechos documentados. Lo dudoso va matizado ("reportedly", "by some estimates").
@@ -11,7 +11,7 @@
 ## Guion (en inglés, el idioma del canal)
 
 **[INTRO]**
-Today, if a beauty product hurts you, you leave a one-star review. For most of history, you just died, and then everyone bought more of it. People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire. And the worst part? Most of them knew something was a little off. They just looked too good to stop. So here are the beauty trends that slowly killed people, starting with the mildly terrible, and ending with the one that changed the law.
+Today, if a beauty product hurts you, you leave a one-star review. For most of history, you just died, and then everyone bought more of it. People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire. And the worst part? Most of them knew something was a little off. They just looked too good to stop. So here are the beauty trends that slowly killed people, starting with the mildly terrible, and ending with a couple that, uncomfortably, aren't fully history yet.
 
 **[0. ANCIENT EGYPT: LEAD EYELINER, WITH A TWIST]**
 Let's start at the beginning. Ancient Egypt. Everybody, and I mean everybody, rich or poor, man or woman, wore thick black eyeliner called kohl. And the main ingredient in a lot of it? Lead. Ground-up lead minerals, mixed with fat, painted right around your eyes, every single day, for thousands of years. Sounds like a disaster. But here's the weird part. In 2010, French chemists recreated those lead compounds and tested them on skin cells. They found that tiny amounts actually triggered the cells to produce nitric oxide, which helps the immune system fight off bacteria. In a world with dirty water, flies everywhere and no antibiotics, eye infections were a real killer, and that eyeliner may have helped protect against them. So, Egyptian makeup was toxic, but possibly also medicine. Which is the most Egyptian thing ever. Don't try it at home. Seriously. Lead is still lead.
@@ -46,8 +46,14 @@ And radiation wasn't done with beauty yet. In the 1920s, unwanted body hair was 
 **[10. LASH LURE, THE ONE THAT CHANGED THE LAW]**
 And finally, the trend that changed everything. In the 1930s, an American product called Lash Lure promised permanent dark eyelashes. No more mascara. Just dye your lashes once and you're done. Except the dye contained a chemical that caused horrific allergic reactions. Some women got painful blisters and ulcers around their eyes. Several were left blind. At least one woman died. And here's the scariest part. It was completely legal. At the time, there was no law in the US that said cosmetics had to be safe before you sold them. Lash Lure became one of the horror stories that pushed Congress to pass a new law in 1938, finally giving the government power to regulate cosmetics. So, every time you read a warning label on your makeup, that's partly thanks to the women who went blind trying to look pretty.
 
+**[11. LEAD HAIR DYE, LEGAL FOR WAY TOO LONG]**
+So, problem solved in 1938, right? Laws, labels, safety, the end. Not quite. Remember lead? The stuff that wrecked faces in the 1700s? For decades, some men's hair dyes in the United States, the kind that slowly darken grey hair over a few weeks, used a lead compound called lead acetate. It was approved back in 1980, when people thought the small amount absorbed through the scalp was harmless. Then the research kept piling up showing that there's no safe level of lead, especially for kids, who could pick it up from towels, pillows, or just touching their dad's hair. The US finally pulled the approval in 2018, and companies had until 2022 to get it out. Twenty twenty-two. So the same poison that was killing aristocrats when powdered wigs were in fashion was legally on store shelves while you were watching YouTube. Possibly this channel. Hopefully this channel.
+
+**[12. MERCURY SKIN CREAMS, STILL HAPPENING]**
+And the last one isn't history at all. Remember mercury? The stuff that made hat makers shake? Mercury also lightens skin, by blocking the pigment your body makes. So, even today, there are illegal skin-lightening creams sold around the world, often online or without proper labels, that contain mercury. The World Health Organization has repeatedly warned about them. The mercury gets absorbed through the skin and can damage the kidneys and the nervous system, and it can even affect people living in the same house. Health agencies in the US, Europe and elsewhere still regularly find and seize these products. So, the next time someone says people in the past were so dumb for putting poison on their faces, maybe hold that thought. The poison is just better at hiding now.
+
 **[OUTRO]**
-So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. Honestly, we still do. We just do it with a few more labels. Anyway, YouTube thinks you'll like this video next, so click it. And subscribe, before someone invents beauty trend number ten.
+So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. And as you just saw, we still do. We just do it with a few more labels, and we read even fewer of them. Anyway, YouTube thinks you'll like this video next, so click it. And subscribe, before someone invents beauty trend number ten.
 
 ---
 
@@ -63,4 +69,6 @@ So, lead around your eyes, deadly nightshade in them, more lead on your face, ar
 - Tho-Radia (Francia, años 30) ✔. Radium Girls (US Radium Corporation, demanda y acuerdo de 1928) ✔.
 - Kohl egipcio con plomo y estudio de 2010 (Amatore y colaboradores, *Analytical Chemistry*): producción de óxido nítrico, posible efecto protector frente a infecciones → "may have helped" ✔.
 - Depilación con rayos X (años 20–40, Tricho System; advertencias de la AMA; cicatrices y cánceres a largo plazo) ✔. "Hundreds of thousands … may have" va matizado.
+- Acetato de plomo en tintes capilares masculinos: aprobado por la FDA en 1980, retirado en 2018, con fecha efectiva en 2022 ✔.
+- Cremas aclarantes con mercurio: alertas de la OMS y decomisos periódicos de la FDA y de la UE ✔. Afectan a riñones y sistema nervioso, y también a quienes conviven con quien las usa ✔.
 - Lash Lure (1933): varias mujeres ciegas y al menos una muerta ✔. Ley Federal de Alimentos, Medicamentos y Cosméticos de 1938 ✔.
