@@ -87,7 +87,7 @@ function desk(x, gy, w = 520) {
 
 // ---------- characters ----------
 // outfit: 'stick' (plain), 'tshirt', 'tunic'; hair: 'none' | 'messy' | 'long' | 'grey'
-function inkPerson(x, gy, s, { pose = 'stand', mood = 'neutral', outfit = 'stick', hair = 'none', flip = false, prop = null } = {}) {
+function inkPerson(x, gy, s, { pose = 'stand', mood = 'neutral', outfit = 'stick', hair = 'none', flip = false, prop = null, hairColor = null, shirt = null } = {}) {
   const P = POSES[pose] || POSES.stand;
   const drop = P.seated ? s * 0.33 : 0;
   group(flip ? `translate(${2 * x} 0) scale(-1 1)` : '', () => {
@@ -107,7 +107,7 @@ function inkPerson(x, gy, s, { pose = 'stand', mood = 'neutral', outfit = 'stick
     });
     if (outfit === 'stick') limb([[x, sy], [x, hipY]]);
     if (outfit === 'tshirt') {
-      rawPath(`M${x - s * 0.07} ${sy} L${x + s * 0.07} ${sy} L${x + s * 0.075} ${hipY + s * 0.03} L${x - s * 0.075} ${hipY + s * 0.03} Z`, { fill: PAL.shirt, width: LW });
+      rawPath(`M${x - s * 0.07} ${sy} L${x + s * 0.07} ${sy} L${x + s * 0.075} ${hipY + s * 0.03} L${x - s * 0.075} ${hipY + s * 0.03} Z`, { fill: shirt || PAL.shirt, width: LW });
     }
     if (outfit === 'tunic') {
       const hem = hipY + s * 0.14; let d = `M${x - s * 0.06} ${sy} L${x + s * 0.06} ${sy} L${x + s * 0.1} ${hem}`;
@@ -127,10 +127,10 @@ function inkPerson(x, gy, s, { pose = 'stand', mood = 'neutral', outfit = 'stick
         d += (i ? ' L' : 'M') + (x + Math.cos(a) * rr).toFixed(1) + ' ' + (hy + Math.sin(a) * rr).toFixed(1);
       }
       d += ` Q ${x + r * 0.5} ${hy - r * 0.35} ${x} ${hy - r * 0.45} Q ${x - r * 0.6} ${hy - r * 0.3} ${x - r * 1.05} ${hy + r * 0.05} Z`;
-      rawPath(d, { fill: hair === 'grey' ? '#9a9a9a' : PAL.hair, width: 2 });
+      rawPath(d, { fill: hair === 'grey' ? '#9a9a9a' : (hairColor || PAL.hair), width: 2 });
     }
     if (hair === 'long') {
-      rawPath(`M${x - r * 1.05} ${hy + r * 1.3} Q ${x - r * 1.25} ${hy - r * 1.3} ${x} ${hy - r * 1.1} Q ${x + r * 1.25} ${hy - r * 1.3} ${x + r * 1.05} ${hy + r * 1.3} L${x + r * 0.75} ${hy + r * 1.25} Q ${x + r * 0.9} ${hy - r * 0.2} ${x + r * 0.2} ${hy - r * 0.5} Q ${x - r * 0.9} ${hy - r * 0.2} ${x - r * 0.75} ${hy + r * 1.25} Z`, { fill: PAL.hair, width: 2 });
+      rawPath(`M${x - r * 1.05} ${hy + r * 1.3} Q ${x - r * 1.25} ${hy - r * 1.3} ${x} ${hy - r * 1.1} Q ${x + r * 1.25} ${hy - r * 1.3} ${x + r * 1.05} ${hy + r * 1.3} L${x + r * 0.75} ${hy + r * 1.25} Q ${x + r * 0.9} ${hy - r * 0.2} ${x + r * 0.2} ${hy - r * 0.5} Q ${x - r * 0.9} ${hy - r * 0.2} ${x - r * 0.75} ${hy + r * 1.25} Z`, { fill: hairColor || PAL.hair, width: 2 });
     }
     // face: small dot eyes, thin mouth (Ink in-video style)
     const ey = hy + r * 0.02, ex = r * 0.3;

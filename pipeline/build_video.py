@@ -15,7 +15,7 @@ import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.path.join(HERE, 'models')
-PAUSE = 0.35      # silence after each scene's line (s)
+PAUSE = 0.25      # silence after each scene's line (s)
 LEAD_IN = 0.3     # silence before the first line (s)
 FPS = 30
 
@@ -26,11 +26,17 @@ def tts(scenes, out_dir, voice, speed):
     lang = 'en-gb' if voice.startswith('b') else 'en-us'
     os.makedirs(os.path.join(out_dir, 'audio'), exist_ok=True)
     clips, sr = [], 24000
+    import hashlib
     for sc in scenes:
-        a, sr = k.create(sc['text'], voice=sc.get('voice') or voice, speed=speed, lang=lang)
-        sf.write(os.path.join(out_dir, 'audio', f"{sc['id']}.wav"), a, sr)
+        key = hashlib.md5(f"{sc['text']}|{sc.get('voice') or voice}|{speed}".encode()).hexdigest()[:12]
+        wav, tag = os.path.join(out_dir, 'audio', f"{sc['id']}.wav"), os.path.join(out_dir, 'audio', f"{sc['id']}.key")
+        if os.path.exists(wav) and os.path.exists(tag) and open(tag).read() == key:
+            a, sr = sf.read(wav, dtype='float32')
+        else:
+            a, sr = k.create(sc['text'], voice=sc.get('voice') or voice, speed=speed, lang=lang)
+            sf.write(wav, a, sr); open(tag, 'w').write(key)
+            print(f"voice {sc['id']}: {len(a) / sr:.2f}s", flush=True)
         clips.append(a)
-        print(f"voice {sc['id']}: {len(a) / sr:.2f}s", flush=True)
     return clips, sr
 
 
@@ -68,11 +74,18 @@ def main():
     ap.add_argument('project')
     ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--speed', type=float, default=1.0)
+    ap.add_argument('--tts-only', action='store_true')
     args = ap.parse_args()
     out_dir = os.path.join(os.path.abspath(args.project), 'out')
-    scenes = json.load(open(os.path.join(out_dir, 'scenes.json')))
+    sj = os.path.join(out_dir, 'scenes.json')
+    if True:  # always refresh texts straight from scenes.js
+        os.makedirs(out_dir, exist_ok=True)
+        subprocess.run(['node', '-e', f"const s=require({json.dumps(os.path.join(os.path.abspath(args.project), 'scenes.js'))});"
+                        f"require('fs').writeFileSync({json.dumps(sj)}, JSON.stringify(s.map(({{id,text,voice}})=>({{id,text,voice}}))))"], check=True)
+    scenes = json.load(open(sj))
     clips, sr = tts(scenes, out_dir, args.voice, args.speed)
-    assemble(scenes, clips, sr, out_dir)
+    if not args.tts_only:
+        assemble(scenes, clips, sr, out_dir)
 
 
 if __name__ == '__main__':

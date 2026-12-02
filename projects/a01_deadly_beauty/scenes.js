@@ -1,16 +1,202 @@
-/* global mascot, inkPerson, paperGrain, text, el, room, rawPath, rawLine */
-module.exports = [
-  { id: 'mascot_sheet', text: '', draw() {
-    el('rect', { x: 0, y: 0, width: 1920, height: 1080, fill: '#fdfcf8' });
-    text(960, 110, 'mascota del canal A', 56, { color: '#333' });
-    mascot(330, 930, 640, { mood: 'happy' });
-    mascot(800, 930, 640, { mood: 'worried', pose: 'scared' });
-    mascot(1270, 930, 640, { mood: 'neutral', pose: 'point' });
-    mascot(1680, 930, 640, { mood: 'sad', pose: 'hug' });
-    paperGrain(0.05);
-  } },
-  { id: 'chapter_card', text: '', draw() {
-    el('rect', { x: 0, y: 0, width: 1920, height: 1080, fill: '#ffffff' });
-    text(960, 600, 'lead face paint', 150, { font: 'MARK', color: '#111', spacing: 0 });
-  } },
-];
+// A01 — Beauty Trends That Slowly Killed People. One entry = one narrated line + one drawing.
+// Draw functions run in the browser with the globals from pipeline/lib/{draw,ink,kit_a}.js.
+/* eslint-disable no-undef */
+const L = [];
+const S = (id, text, draw) => L.push({ id, text, draw });
+const GY = 960;
+
+// ---------------- INTRO ----------------
+S('i01', 'Today, if a beauty product hurts you, you leave a one-star review.', function () { bgBathroom(); lady(560, GY, 560, { style: 'modern', dress: '#e7a6b8', mood: 'sad' }); ratingStars(1250, 420, 1, 1.3); tube(1250, 900, 0.9, 'CREAM'); paperGrain(); });
+S('i02', 'For most of history, you just died, and then everyone bought more of it.', function () { bgWhite(); grave(560, 900, 1.4, 'RIP'); lady(1100, GY, 520, { dress: '#7d5ba6', mood: 'happy', pose: 'hold' }); lady(1450, GY, 520, { dress: '#c96a4b', mood: 'happy', pose: 'cheer' }); jar(1230, 620, 0.6, { label: 'BUY' }); paperGrain(); });
+S('i03', 'People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire.', function () { bgWhite(); bottle(380, 800, 1.5, { color: '#b9d4a6', skull: true, label: 'FACE' }); eyeBig(960, 520, 0.75, { pupil: 0.9 }); lady(1520, GY, 520, { style: 'crinoline', dress: '#e0a8c0', mood: 'scared', onFire: true }); paperGrain(); });
+S('i04', 'And the worst part? Most of them knew something was a little off.', function () { narr(['they kind of', 'knew...'], { pose: 'hug', mood: 'worried' }); });
+S('i05', 'They just looked too good to stop.', function () { bgPalace(); lady(760, GY, 600, { dress: '#c43b3b', mood: 'happy', paleFace: true }); mirror(1300, 520, 1.2); bubble(1000, 230, 'stunning.'); paperGrain(); });
+S('i06', 'So here are the beauty trends that slowly killed people,', function () { big(['BEAUTY TRENDS', 'THAT KILLED'], { color: ['#111', '#d23c3c'], size: 140 }); });
+S('i07', "starting with the mildly terrible, and ending with a couple that, uncomfortably, aren't fully history yet.", function () { narr(['...some are', 'not history', 'yet'], { pose: 'scared', mood: 'worried' }); });
+
+// ---------------- 1. KOHL ----------------
+S('k00', "Let's start at the beginning.", function () { chapter('lead eyeliner', '#1'); });
+S('k01', 'Ancient Egypt.', function () { bgEgypt(); lady(860, GY, 560, { style: 'egypt', bob: true, liner: true, mood: 'happy' }); caption('ANCIENT EGYPT'); paperGrain(); });
+S('k02', 'Everybody, and I mean everybody, rich or poor, man or woman, wore thick black eyeliner called kohl.', function () { bgEgypt(); lady(450, GY, 520, { style: 'egypt', bob: true, liner: true, mood: 'happy' }); lady(780, GY, 520, { style: 'egypt', bob: true, liner: true, mood: 'neutral', dress: '#f4f1e6' }); lady(1110, GY, 520, { style: 'egypt', bob: true, liner: true, mood: 'happy' }); caption('KOHL'); paperGrain(); });
+S('k03', 'And the main ingredient in a lot of it? Lead.', function () { bgWhite(); pbTile(960, 500, 1.6); caption('LEAD', { color: '#9aa3ad' }); paperGrain(); });
+S('k04', 'Ground-up lead minerals, mixed with fat, painted right around your eyes, every single day, for thousands of years.', function () { bgEgypt(); lady(760, GY, 640, { style: 'egypt', bob: true, liner: true, mood: 'happy', pose: 'hold' }); jar(1200, 860, 1.1, { label: 'KOHL', color: '#151515' }); paperGrain(); });
+S('k05', 'Sounds like a disaster.', function () { narr(['sounds like', 'a disaster'], { pose: 'scared', mood: 'worried' }); });
+S('k06', "But here's the weird part. In 2010, French chemists recreated those lead compounds and tested them on skin cells.", function () { bgLab(); gent(560, GY, 560, { labcoat: true, glasses: true, hat: 'none', mood: 'neutral', pose: 'hold' }); gent(900, GY, 560, { labcoat: true, hat: 'none', mustache: false, mood: 'happy', pose: 'point' }); bottle(1250, 900, 0.9, { color: '#bfe0ee', label: 'Pb' }); caption('2010'); paperGrain(); });
+S('k07', 'They found that tiny amounts actually triggered the cells to produce nitric oxide, which helps the immune system fight off bacteria.', function () { bgWhite(); [[500, 520], [640, 420], [600, 640]].forEach(([x, y]) => { C(x, y, 90, { fill: '#f5c9c9', width: 5 }); C(x, y, 28, { fill: '#d98a8a', width: 3 }); }); arrowR(760, 520, 960, 520, '#3aa655'); pbTile(1130, 520, 1.1, 'NO', 'NITRIC OXIDE', '#9fd3a8'); redX(1560, 520, 0.6); C(1560, 520, 60, { fill: '#c9b2e6', width: 4 }); paperGrain(); });
+S('k08', 'In a world with dirty water, flies everywhere and no antibiotics, eye infections were a real killer,', function () { bgWhite(); eyeBig(960, 520, 1.3, { red: true }); caption('EYE INFECTIONS'); paperGrain(); });
+S('k09', 'and that eyeliner may have helped protect against them.', function () { bgEgypt(); lady(820, GY, 600, { style: 'egypt', bob: true, liner: true, mood: 'happy', pose: 'cheer' }); check(1350, 420, 1); paperGrain(); });
+S('k10', 'So, Egyptian makeup was toxic, but possibly also medicine. Which is the most Egyptian thing ever.', function () { big(['TOXIC', '+ MEDICINE?'], { color: ['#9aa3ad', '#3aa655'] }); });
+S('k11', "Don't try it at home. Seriously. Lead is still lead.", function () { narr(["don't try", 'this at home'], { pose: 'point', mood: 'worried' }); });
+
+// ---------------- 2. BELLADONNA ----------------
+S('b00', 'Fast forward a few thousand years to Renaissance Italy.', function () { chapter('deadly nightshade', '#2'); });
+S('b01', 'Big, dark pupils are in. They make you look young, interested, maybe in love.', function () { bgPalace(); lady(700, GY, 600, { dress: '#7d5ba6', pupils: true, mood: 'happy' }); gent(1250, GY, 600, { coat: '#3b4a6b', hat: 'none', mood: 'happy', flip: true }); bubble(1250, 230, 'wow', { tail: 'left' }); paperGrain(); });
+S('b02', "Problem: you can't exactly flex your pupils on command.", function () { narr(['flex your', 'pupils?'], { pose: 'hug', mood: 'confused' }); });
+S('b03', 'Solution: squeeze the juice of a plant called deadly nightshade straight into your eyeballs.', function () { bgPalace(); lady(700, GY, 600, { dress: '#7d5ba6', mood: 'neutral', pose: 'cheer' }); dropper(700, 280, 0.9); nightshade(1350, 900, 1.8); paperGrain(); });
+S('b04', "It's right there in the name. Deadly. Nightshade.", function () { big(['DEADLY', 'NIGHTSHADE'], { color: ['#d23c3c', '#111'] }); });
+S('b05', 'The Italians called it belladonna, "beautiful woman", which is a great example of branding over safety.', function () { big(['BELLADONNA'], { color: '#7b4fa3', sub: '= "beautiful woman"' }); });
+S('b06', 'It worked, too. The chemical inside, atropine, blows your pupils wide open.', function () { bgWhite(); eyeBig(960, 500, 1.4, { pupil: 0.92 }); caption('ATROPINE'); paperGrain(); });
+S('b07', 'It also blurs your vision, makes your heart race,', function () { bgWhite(); eyeBig(960, 500, 1.4, { pupil: 0.92, red: true }); caption('BLURRY + RACING HEART'); paperGrain(); });
+S('b08', 'and with regular use it could seriously damage your eyes.', function () { bgPalace(); lady(800, GY, 600, { dress: '#7d5ba6', pupils: true, mood: 'worried' }); warning(1350, 520, 0.9, 'EYE DAMAGE'); paperGrain(); });
+S('b09', "So, you look gorgeous, you just can't see who you're looking gorgeous at.", function () { bgPalace(); lady(520, GY, 600, { dress: '#7d5ba6', pupils: true, mood: 'happy', flip: true }); nightshade(200, 900, 1.3); gent(1350, GY, 600, { hat: 'none', mood: 'confused' }); bubble(1350, 230, 'hello?'); paperGrain(); });
+S('b10', "And here's the funny part. Doctors still use atropine to dilate your pupils today.", function () { bgLab(); gent(760, GY, 600, { labcoat: true, glasses: true, hat: 'none', mustache: false, mood: 'happy', pose: 'hold' }); dropper(1000, 560, 0.9); caption('TODAY'); paperGrain(); });
+S('b11', "They just use a tiny, controlled dose, and they don't call it beautiful woman juice.", function () { narr(['"beautiful', 'woman juice"'], { pose: 'point', mood: 'happy' }); });
+
+// ---------------- 3. LEAD FACE PAINT ----------------
+S('l00', 'Next up, the face.', function () { chapter('lead face paint', '#3'); });
+S('l01', 'For centuries, the ideal skin in Europe was pale.', function () { bgPalace('#efd9b8'); lady(700, GY, 600, { dress: '#c43b3b', paleFace: true, mood: 'happy' }); lady(1150, GY, 600, { dress: '#3b6ea8', paleFace: true, mood: 'neutral', hairColor: '#d9b45a' }); paperGrain(); });
+S('l02', "Like, haven't-seen-the-sun-since-birth pale,", function () { narr(["haven't seen", 'the sun', 'since birth'], { pose: 'scared', mood: 'worried' }); });
+S('l03', 'because a tan meant you worked outside, and working outside meant you were poor.', function () { sky('#9fcfe2', '#e8f3f6'); sun(1650, 170, 180); grassGround(700); gent(700, GY, 560, { hat: 'felt', coat: '#8a6a4a', mood: 'sad', mustache: true }); lady(1100, GY, 560, { style: 'apron', dress: '#9a8a6a', mood: 'sad' }); caption('TAN = POOR'); paperGrain(); });
+S('l04', 'The fix was a cream called Venetian ceruse, white lead mixed with vinegar.', function () { bgWhite(); pbTile(520, 560, 1.1); text(800, 590, '+', 120, { font: 'MARK' }); bottle(1060, 760, 1.2, { color: '#e3d6a8', label: 'VINEGAR' }); text(1300, 590, '=', 120, { font: 'MARK' }); jar(1580, 680, 1.3, { label: 'CERUSE' }); paperGrain(); });
+S('l05', 'You spread it on thick, and boom, porcelain doll.', function () { bgPalace(); lady(800, GY, 640, { dress: '#c43b3b', paleFace: true, mood: 'happy', pose: 'cheer' }); mirror(1400, 520, 1.1); caption('PORCELAIN DOLL'); paperGrain(); });
+S('l06', 'Queen Elizabeth the First is famously painted with that bright white face,', function () { bgPalace('#d9c2e0'); lady(900, GY, 680, { dress: '#c43b3b', ruff: true, crown: true, hairColor: '#c2552a', paleFace: true, mood: 'neutral' }); caption('ELIZABETH I'); paperGrain(); });
+S('l07', "and she's often said to have used it.", function () { bgPalace('#d9c2e0'); lady(700, GY, 640, { dress: '#c43b3b', ruff: true, crown: true, hairColor: '#c2552a', paleFace: true, mood: 'neutral' }); mascot(1400, GY, 460, { pose: 'point', mood: 'neutral', flip: true }); bubble(1400, 360, 'allegedly', { tail: 'right' }); paperGrain(); });
+S('l08', "Here's the catch. Lead eats your skin. So it caused blotches and scars.", function () { bgPalace(); lady(760, GY, 640, { dress: '#c43b3b', paleFace: true, blotches: true, mood: 'sad' }); mirror(1350, 520, 1.1); paperGrain(); });
+S('l09', 'And how do you cover blotches and scars? With more lead.', function () { bgPalace(); lady(760, GY, 640, { dress: '#c43b3b', paleFace: true, mood: 'happy', pose: 'hold' }); jar(1100, 900, 0.9, { label: 'CERUSE' }); caption('MORE LEAD'); paperGrain(); });
+S('l10', "It's a subscription model. Speaking of which, subscribe, it's less toxic.", function () { bgWhite(); subscribeBtn(1150, 520, 1.6); mascot(500, GY, 560, { pose: 'point', mood: 'happy' }); text(1150, 760, '(less toxic)', 56, { color: '#555' }); paperGrain(); });
+S('l11', 'Over time, users could lose hair, lose teeth, and slowly poison their brains.', function () { bgPalace(); lady(760, GY, 640, { dress: '#c43b3b', paleFace: true, blotches: true, mood: 'sad', hairColor: '#8a7a6a' }); skull(1350, 560, 1.1); paperGrain(); });
+S('l12', 'In 1760, the famous London beauty Maria Gunning, Countess of Coventry, died at just 27,', function () { bgPalace('#e6d3e8'); lady(800, GY, 640, { dress: '#3b6ea8', paleFace: true, mood: 'happy', hairColor: '#d9b45a' }); calendar(1400, 520, 1, '1760', 'LONDON'); paperGrain(); });
+S('l13', 'and people at the time blamed her makeup. She was called a "victim of cosmetics".', function () { bgWhite(); newspaper(960, 860, 1.5, 'VICTIM', 'of cosmetics'); paperGrain(); });
+S('l14', 'Which is a very elegant way to say the face cream got her.', function () { narr(['the face cream', 'got her'], { pose: 'point', mood: 'sad' }); });
+
+// ---------------- 4. ARSENIC WAFERS ----------------
+S('w00', 'Fast forward to the Victorians.', function () { chapter('arsenic wafers', '#4'); });
+S('w01', 'Still obsessed with pale skin, but now with science. Allegedly.', function () { bgLab(); gent(620, GY, 580, { labcoat: true, glasses: true, hat: 'none', mood: 'happy', pose: 'point' }); lady(1050, GY, 580, { style: 'crinoline', dress: '#b06b8f', paleFace: true, mood: 'happy' }); caption('SCIENCE!'); paperGrain(); });
+S('w02', 'Their answer was arsenic. Yes, the poison. The one from murder mysteries.', function () { bgWhite(); pbTile(650, 540, 1.4, 'As', 'ARSENIC', '#b9d4a6'); bottle(1250, 840, 1.6, { color: '#b9d4a6', skull: true, label: 'POISON' }); paperGrain(); });
+S('w03', 'In small doses, arsenic damages your blood vessels, which makes your skin look pale and almost see-through.', function () { bgPalace('#e9dccb'); lady(860, GY, 640, { style: 'crinoline', dress: '#b06b8f', paleFace: true, mood: 'worried' }); caption('SEE-THROUGH SKIN'); paperGrain(); });
+S('w04', 'So of course, someone put it in a snack.', function () { narr(['...in', 'a snack'], { pose: 'scared', mood: 'worried' }); });
+S('w05', 'In the late 1800s, you could buy a product with the real name', function () { bgWhite(); waferBox(960, 760, 1.8); paperGrain(); });
+S('w06', '"Dr. Campbell\'s Safe Arsenic Complexion Wafers".', function () { bgWhite(); waferBox(700, 760, 1.6); [0, 1, 2].forEach((i) => wafer(1250 + i * 110, 760, 1.4)); caption('A REAL PRODUCT'); paperGrain(); });
+S('w07', 'The word "safe" is doing a lot of heavy lifting there.', function () { big(['"SAFE"'], { color: '#2b6a3f', size: 220, sub: 'doing a lot of work here' }); });
+S('w08', 'Ads promised a flawless complexion, and you just ate them like candy.', function () { bgWhite(); newspaper(700, 860, 1.4, 'FLAWLESS!', 'just eat a wafer'); lady(1450, GY, 560, { style: 'crinoline', dress: '#b06b8f', mood: 'happy', pose: 'hold' }); wafer(1550, 640, 1); paperGrain(); });
+S('w09', 'The side effects included headaches, vomiting, and, eventually, being dead.', function () { bgWhite(); lady(650, GY, 560, { style: 'crinoline', dress: '#b06b8f', paleFace: true, mood: 'sad' }); coffin(1300, 920, 1.3); paperGrain(); });
+S('w10', 'People believed in it partly because of stories about peasants in Austria who ate arsenic regularly and supposedly looked great.', function () { sky('#9fcfe2', '#e8f3f6'); mountains(640, '#c3d2e4'); grassGround(720); gent(650, GY, 560, { hat: 'felt', coat: '#6b8a4a', mood: 'happy' }); gent(1000, GY, 560, { hat: 'felt', coat: '#8a6a4a', mood: 'happy', mustache: false }); caption('AUSTRIA'); paperGrain(); });
+S('w11', 'Nobody stopped to ask how great they looked at their funerals.', function () { bgWhite(); grave(700, 900, 1.3, 'RIP'); grave(1050, 900, 1.1, 'RIP'); mascot(1550, GY, 520, { pose: 'hug', mood: 'worried', flip: true }); paperGrain(); });
+
+// ---------------- 5. ARSENIC GREEN ----------------
+S('g00', "And the arsenic didn't stop at food.", function () { chapter('arsenic green', '#5'); });
+S('g01', 'In 1775, a chemist named Carl Scheele invented a stunning new green dye.', function () { bgLab(); gent(650, GY, 600, { labcoat: true, glasses: true, hat: 'none', mood: 'happy', pose: 'hold' }); bottle(1100, 900, 1.3, { color: '#3fae5c', label: 'GREEN' }); calendar(1550, 480, 0.8, '1775', 'SCHEELE'); paperGrain(); });
+S('g02', 'Bright, rich, impossible to ignore. The secret ingredient? You guessed it. Arsenic.', function () { big(['SECRET INGREDIENT:', 'ARSENIC'], { color: ['#111', '#3aa655'] }); });
+S('g03', 'Suddenly, everything was green. Wallpaper, gloves, ball gowns, even fake flowers for your hair.', function () { bgGreenWallpaper(); lady(820, GY, 620, { style: 'crinoline', dress: '#3fae5c', mood: 'happy' }); flower(1350, 600, 1.4); flower(1550, 750, 1.1); paperGrain(); });
+S('g04', 'Every time you danced, a little cloud of poison dust puffed off your dress.', function () { bgBallroom(); lady(800, GY, 620, { style: 'crinoline', dress: '#3fae5c', mood: 'happy' }); dustCloud(800, 760, 1.8); gent(1300, GY, 600, { hat: 'none', mood: 'happy', flip: true }); paperGrain(); });
+S('g05', 'In 1862, a British magazine printed a cartoon of a skeleton inviting a lady to dance, called "The Arsenic Waltz".', function () { bgBallroom(); lady(700, GY, 600, { style: 'crinoline', dress: '#3fae5c', mood: 'happy' }); skeleton(1150, GY, 600, { pose: 'cheer' }); dustCloud(700, 700, 1.4); caption('THE ARSENIC WALTZ'); paperGrain(); });
+S('g06', "And it wasn't really a joke.", function () { narr(["it wasn't", 'a joke'], { pose: 'stand', mood: 'sad' }); });
+S('g07', 'The people who suffered most were the workers making this stuff.', function () { bgWorkshop(); [450, 800, 1150].forEach((x, i) => lady(x, GY, 520, { style: 'apron', dress: ['#8fa6c0', '#a68f6b', '#9a8aa8'][i], mood: 'sad', pose: 'hold' })); dustCloud(800, 700, 2.5); paperGrain(); });
+S('g08', 'In 1861, a 19-year-old artificial flower maker in London, Matilda Scheurer, died after months of dusting arsenic green onto leaves.', function () { bgWorkshop(); lady(650, GY, 600, { style: 'apron', dress: '#8fa6c0', mood: 'sad', pose: 'hold' }); flower(1000, 700, 1); flower(1150, 760, 1); dustCloud(1050, 700, 1.4); calendar(1600, 450, 0.8, '1861', 'LONDON'); paperGrain(); });
+S('g09', 'Her nails, her eyes, even her vomit had turned green.', function () { bgWhite(); lady(960, GY, 640, { style: 'apron', dress: '#8fa6c0', mood: 'sad', hands: '#3fae5c' }); dustCloud(960, 500, 1.6); caption('EVERYTHING WAS GREEN', { color: '#3fae5c' }); paperGrain(); });
+S('g10', 'Her death made the newspapers, and slowly, people started asking whether looking fabulous was worth it.', function () { bgWhite(); newspaper(960, 860, 1.5, 'POISONED', 'by a green dye'); paperGrain(); });
+S('g11', 'The answer took a while.', function () { narr(['the answer', 'took a while'], { pose: 'hug', mood: 'neutral' }); });
+
+// ---------------- 6. CRINOLINE FIRES ----------------
+S('c00', 'Now, the 1850s.', function () { chapter('crinoline fires', '#6'); });
+S('c01', 'The fashion is huge skirts. Not big. Huge.', function () { bgPalace('#efd9b8'); lady(960, GY, 640, { style: 'crinoline', dress: '#e0a8c0', mood: 'happy' }); caption('HUGE'); paperGrain(); });
+S('c02', 'To get that shape, women wore the crinoline, a giant cage of steel hoops under the dress, sometimes almost two meters wide.', function () { bgWhite(); lady(960, GY, 640, { style: 'crinoline', dress: 'rgba(224,168,192,0.35)', mood: 'happy' }); arrowR(1240, 1010, 1260, 1010, '#111'); rawLine([[680, 1010], [1240, 1010]], { width: 6 }); arrowR(700, 1010, 660, 1010, '#111'); text(960, 1065, '~2 METERS', 50, { font: 'MARK' }); paperGrain(); });
+S('c03', 'Great for looking dramatic. Terrible for doors, stairs, sitting down, and existing near a fireplace.', function () { bgPalace('#efd9b8'); lady(780, GY, 620, { style: 'crinoline', dress: '#e0a8c0', mood: 'worried' }); fireplace(1450, 820, 1.1); paperGrain(); });
+S('c04', 'And in the 1800s, everything was near a fireplace. Candles, oil lamps, open hearths.', function () { bgPalace('#efd9b8'); fireplace(700, 820, 1.2); candle(1150, 820, 1.2); candle(1350, 820, 1); candle(1550, 820, 1.3); paperGrain(); });
+S('c05', 'One little spark, and the airy fabric over the cage went up in seconds,', function () { bgPalace('#efd9b8'); fireplace(1450, 820, 1.1); lady(780, GY, 620, { style: 'crinoline', dress: '#e0a8c0', mood: 'scared', pose: 'scared', onFire: true }); paperGrain(); });
+S('c06', "and because of the cage, you couldn't easily get close enough to put it out.", function () { bgPalace('#efd9b8'); lady(700, GY, 600, { style: 'crinoline', dress: '#e0a8c0', mood: 'scared', pose: 'scared', onFire: true }); gent(1350, GY, 580, { hat: 'none', mood: 'scared', pose: 'scared', flip: true }); bubble(1350, 230, "I can't reach!"); paperGrain(); });
+S('c07', 'By some estimates, thousands of women died this way in England alone.', function () { big(['THOUSANDS'], { color: '#d23c3c', size: 200, sub: '(by some estimates)' }); });
+S('c08', "In 1871, two of Oscar Wilde's half-sisters died after one of their dresses caught fire at a party.", function () { bgBallroom(); lady(650, GY, 580, { style: 'crinoline', dress: '#e8d9a0', mood: 'scared', onFire: true }); lady(1150, GY, 580, { style: 'crinoline', dress: '#c9d8e8', mood: 'scared', pose: 'scared' }); calendar(1650, 420, 0.7, '1871', 'IRELAND'); paperGrain(); });
+S('c09', 'The fashion of the time was, quite literally, flammable.', function () { bgWhite(); fire(960, 720, 2, true); caption('LITERALLY FLAMMABLE'); paperGrain(); });
+
+// ---------------- 7. MERCURY HATS ----------------
+S('h00', "The men didn't get away with it either.", function () { chapter('mercury hats', '#7'); });
+S('h01', 'Fancy felt hats were the thing to wear,', function () { bgPalace(); gent(700, GY, 620, { hat: 'felt', coat: '#3b4a6b', mood: 'happy' }); gent(1150, GY, 620, { hat: 'top', coat: '#5a3b3b', mood: 'happy', flip: true }); paperGrain(); });
+S('h02', 'and to make felt, hat makers brushed animal fur with a solution of mercury.', function () { bgWorkshop(); gent(650, GY, 600, { hat: 'none', coat: '#7a6a55', mood: 'neutral', pose: 'hold' }); bottle(1050, 900, 1.2, { color: '#c8c8d0', label: 'Hg', skull: true }); feltHat(1450, 800, 1.1); paperGrain(); });
+S('h03', 'Then they breathed it in all day long.', function () { bgWorkshop(); gent(800, GY, 640, { hat: 'none', coat: '#7a6a55', mood: 'worried' }); dustCloud(800, 330, 1.8, '#b8b8c8'); paperGrain(); });
+S('h04', 'Mercury poisoning caused shaking, mood swings, memory loss, and serious paranoia.', function () { bgWorkshop(); gent(860, GY, 660, { hat: 'felt', coat: '#7a6a55', mood: 'worried', shaky: true }); caption('SHAKES + PARANOIA'); paperGrain(); });
+S('h05', 'It got so common there was a name for it.', function () { narr(['it even', 'had a name'], { pose: 'point', mood: 'neutral' }); });
+S('h06', 'In the US, the shakes were called "the Danbury shakes", after a big hat-making town in Connecticut.', function () { big(['DANBURY', 'SHAKES'], { color: ['#111', '#7a6a55'], sub: 'Connecticut, USA' }); });
+S('h07', 'And you\'ve probably heard the phrase "mad as a hatter".', function () { big(['"MAD AS', 'A HATTER"'], { size: 140 }); });
+S('h08', "Historians still argue about whether that's exactly where it came from, but it fits a little too well.", function () { narr(['maybe...', 'but it fits'], { pose: 'hug', mood: 'confused' }); });
+S('h09', 'So, the guy wearing the hat looked classy. The guy who made the hat was slowly losing his mind.', function () { bgWhite(); gent(560, GY, 600, { hat: 'felt', coat: '#3b4a6b', mood: 'happy' }); text(560, 160, 'WEARS IT', 54, { font: 'MARK' }); gent(1360, GY, 600, { hat: 'none', coat: '#7a6a55', mood: 'worried', shaky: true }); text(1360, 160, 'MAKES IT', 54, { font: 'MARK' }); rawLine([[960, 120], [960, 1000]], { width: 4, stroke: '#999' }); paperGrain(); });
+
+// ---------------- 8. CORSETS ----------------
+S('co00', "Okay, I know what you're thinking. Corsets.", function () { chapter('corsets', '#8'); });
+S('co01', 'The ultimate deadly fashion, right? Squashed organs, broken ribs, women fainting every five minutes.', function () { bgPalace(); lady(700, GY, 600, { dress: '#e7b7c4', mood: 'worried', pose: 'scared' }); corset(1300, 700, 1.1); paperGrain(); });
+S('co02', "Well, here's the twist. Most of that is exaggerated.", function () { big(['PLOT TWIST'], { color: '#7b4fa3', size: 180, sub: 'mostly exaggerated' }); });
+S('co03', 'Modern historians and costume researchers who actually test corsets say that, for most women,', function () { bgLab(); lady(600, GY, 580, { style: 'modern', dress: '#e7b7c4', mood: 'happy', pose: 'hold' }); corset(950, 700, 0.8); gent(1350, GY, 580, { labcoat: true, glasses: true, hat: 'none', mustache: false, mood: 'neutral', flip: true }); paperGrain(); });
+S('co04', 'a normal everyday corset was about as uncomfortable as a tight pair of jeans.', function () { bgWhite(); corset(650, 640, 1.4); text(960, 560, '=', 140, { font: 'MARK' }); jeans(1300, 600, 1.4); paperGrain(); });
+S('co05', 'The scary X-rays and wild stories mostly came from extreme cases and from doctors and critics who hated the fashion.', function () { bgLab(); gent(700, GY, 600, { labcoat: true, glasses: true, hat: 'none', mood: 'sad', pose: 'point' }); bubble(900, 220, 'CORSETS ARE EVIL!', { size: 40 }); corset(1450, 700, 0.9); paperGrain(); });
+S('co06', 'So, corsets? Mostly fine.', function () { bgWhite(); corset(800, 640, 1.3); check(1300, 520, 1.2); caption('MOSTLY FINE', { color: '#3aa655' }); paperGrain(); });
+S('co07', 'Which, on this list, is the equivalent of a gold medal.', function () { bgWhite(); mascot(600, GY, 560, { pose: 'cheer', mood: 'happy' }); rawLine([[1250, 250], [1300, 420], [1350, 250]], { stroke: '#d23c3c', width: 14 }); C(1300, 520, 130, { fill: '#f2c230', width: 6 }); text(1300, 560, '1', 120, { font: 'MARK' }); paperGrain(); });
+
+// ---------------- 9. RADIOACTIVE MAKEUP ----------------
+S('r00', 'Then the 20th century showed up and discovered radioactivity.', function () { chapter('radioactive makeup', '#9'); });
+S('r01', 'And people did what people do. They put it on their face.', function () { bgBathroom(); lady(700, GY, 600, { style: 'modern', dress: '#e7a6b8', mood: 'happy', pose: 'hold' }); radiumJar(1200, 920, 1.3); paperGrain(); });
+S('r02', 'In the 1930s, a French brand called Tho-Radia sold creams and powders advertised with radium and thorium,', function () { bgWhite(); jar(700, 760, 1.6, { label: 'THO-RADIA' }); radiumJar(1250, 900, 1.4); calendar(1650, 380, 0.7, '1930s', 'FRANCE'); paperGrain(); });
+S('r03', 'promising to firm and brighten your skin. Radioactive glow, but make it marketing.', function () { bgWhite(); newspaper(960, 880, 1.5, 'GLOW!', 'radium beauty cream'); paperGrain(); });
+S('r04', 'Meanwhile in the US, there were the Radium Girls.', function () { big(['THE RADIUM', 'GIRLS'], { color: ['#111', '#3fbf6a'], size: 150 }); });
+S('r05', 'Young women painting glowing numbers on watch dials with radium paint.', function () { bgDark(); lady(600, GY, 580, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'happy', pose: 'hold' }); brush(900, 640, 1.1); watchDial(1300, 480, 1.3); paperGrain(); });
+S('r06', 'They were told it was harmless, so for fun, some of them painted their nails and teeth with it to glow in the dark.', function () { bgDark(); el('circle', { cx: 960, cy: 560, r: 420, fill: rgrad([[0, '#9dff9a', 0.35], [1, '#9dff9a', 0]]) }); lady(960, GY, 640, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'happy', pose: 'cheer', hands: '#9dff9a' }); bubble(1400, 250, 'harmless!'); paperGrain(); });
+S('r07', 'And to keep their brushes pointy, they licked them.', function () { bgDark(); lady(860, GY, 680, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'neutral', pose: 'hold' }); brush(1010, 520, 1.1, -70); caption('LIP. DIP. PAINT.', { color: '#9dff9a' }); paperGrain(); });
+S('r08', 'Years later, many of them developed horrible illnesses, including bone damage in their jaws.', function () { bgDark(); lady(700, GY, 600, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'sad' }); skull(1300, 560, 1.1); paperGrain(); });
+S('r09', "Several of them sued, and their case became one of the most important workers' rights battles in American history.", function () { bgCongress(); [500, 800, 1100].forEach((x) => lady(x, GY, 520, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'neutral', pose: 'point' })); scroll(1550, 560, 0.9, ['LAWSUIT', 'workers win']); paperGrain(); });
+S('r10', 'They glowed. And then they fought back.', function () { bgDark(); [560, 960, 1360].forEach((x) => lady(x, GY, 560, { style: 'apron', dress: '#8fa6c0', hairColor: '#7a4a2a', mood: 'happy', pose: 'cheer', hands: '#9dff9a' })); caption('THEY FOUGHT BACK', { color: '#9dff9a' }); paperGrain(); });
+
+// ---------------- 10. X-RAY HAIR REMOVAL ----------------
+S('x00', "And radiation wasn't done with beauty yet.", function () { chapter('x-ray hair removal', '#10'); });
+S('x01', 'In the 1920s, unwanted body hair was the enemy, and someone had a brilliant idea.', function () { narr(['a brilliant', 'idea...?'], { pose: 'point', mood: 'confused' }); });
+S('x02', 'X-rays make hair fall out. So why not use X-rays to remove hair?', function () { bgBathroom(); gent(600, GY, 600, { labcoat: true, glasses: true, hat: 'none', mood: 'happy', pose: 'point' }); xray(1000, 960, 1.1); bubble(600, 220, 'genius!'); paperGrain(); });
+S('x03', 'Salons across the United States and Canada started offering X-ray hair removal.', function () { bgBathroom(); xray(400, 960, 1); xray(1000, 960, 1); lady(1650, GY, 520, { style: 'modern', dress: '#e7a6b8', mood: 'happy' }); caption('X-RAY SALON'); paperGrain(); });
+S('x04', "You'd sit under the machine for a few minutes, a few sessions in a row, and your hair would fall out.", function () { bgBathroom(); xray(700, 960, 1.1, true); lady(1050, GY, 560, { style: 'modern', dress: '#e7a6b8', mood: 'happy', pose: 'sit' }); paperGrain(); });
+S('x05', 'Painless, fast, modern.', function () { bgWhite(); newspaper(960, 860, 1.5, 'PAINLESS!', 'fast. modern. x-rays.'); paperGrain(); });
+S('x06', 'The most popular system was called the Tricho System, and hundreds of thousands of women may have used treatments like it.', function () { big(['TRICHO', 'SYSTEM'], { color: ['#111', '#3a8fd0'], sub: 'hundreds of thousands of users?' }); });
+S('x07', 'The problem showed up years later. Thick, scarred skin, painful ulcers, and in many cases, cancer.', function () { bgWhite(); lady(650, GY, 600, { style: 'modern', dress: '#e7a6b8', mood: 'sad', blotches: true }); warning(1300, 480, 1, 'YEARS LATER'); paperGrain(); });
+S('x08', 'Doctors and the American Medical Association warned against it again and again,', function () { bgLab(); gent(700, GY, 600, { labcoat: true, glasses: true, hat: 'none', mood: 'worried', pose: 'point' }); bubble(900, 220, 'STOP IT!'); warning(1450, 520, 0.8, ''); paperGrain(); });
+S('x09', 'and by the 1940s, the practice was mostly shut down.', function () { bgBathroom(); xray(800, 960, 1.1, false); redX(1000, 560, 1.2); caption('1940s'); paperGrain(); });
+S('x10', 'But for a lot of women, the damage had already been done, and it kept appearing decades later.', function () { bgWhite(); lady(650, GY, 600, { style: 'modern', dress: '#b9b9c9', mood: 'sad', hairColor: '#aaaaaa', blotches: true }); calendar(1300, 520, 1, 'LATER', 'DECADES'); paperGrain(); });
+S('x11', "It's the classic story. A miracle, a boom, a disaster, and then a very long silence.", function () { big(['MIRACLE > BOOM', '> DISASTER', '> SILENCE'], { color: ['#3aa655', '#d23c3c', '#999'], size: 110 }); });
+
+// ---------------- 11. LASH LURE ----------------
+S('ll00', 'And finally, the trend that changed everything.', function () { chapter('lash lure', '#11'); });
+S('ll01', 'In the 1930s, an American product called Lash Lure promised permanent dark eyelashes.', function () { bgWhite(); bottle(800, 900, 2, { color: '#3a2a3a', label: 'LASH LURE' }); calendar(1400, 450, 0.8, '1933', 'USA'); paperGrain(); });
+S('ll02', "No more mascara. Just dye your lashes once and you're done.", function () { bgBathroom(); lady(760, GY, 620, { style: 'modern', dress: '#b06b8f', mood: 'happy', liner: true }); bottle(1250, 900, 1.1, { color: '#3a2a3a', label: 'LASH LURE' }); paperGrain(); });
+S('ll03', 'Except the dye contained a chemical that caused horrific allergic reactions.', function () { bgWhite(); warning(960, 470, 1.4, 'ALLERGIC REACTION'); paperGrain(); });
+S('ll04', 'Some women got painful blisters and ulcers around their eyes.', function () { bgWhite(); eyeBig(960, 520, 1.4, { red: true, pupil: 0.3 }); paperGrain(); });
+S('ll05', 'Several were left blind. At least one woman died.', function () { bgWhite(); lady(650, GY, 600, { style: 'modern', dress: '#b06b8f', mood: 'sad' }); grave(1300, 900, 1.3, 'RIP'); paperGrain(); });
+S('ll06', "And here's the scariest part. It was completely legal.", function () { big(['100% LEGAL'], { color: '#d23c3c', size: 200 }); });
+S('ll07', 'At the time, there was no law in the US that said cosmetics had to be safe before you sold them.', function () { bgCongress(); scroll(960, 560, 1.1, ['MAKEUP LAWS', '...none']); paperGrain(); });
+S('ll08', 'Lash Lure became one of the horror stories that pushed Congress to pass a new law in 1938,', function () { bgCongress(); gent(560, GY, 560, { hat: 'none', coat: '#2f3b52', mood: 'neutral', pose: 'point' }); gent(880, GY, 560, { hat: 'none', coat: '#4a3b2f', mustache: false, mood: 'neutral' }); scroll(1450, 560, 1.1, ['NEW LAW', '1938']); paperGrain(); });
+S('ll09', 'finally giving the government power to regulate cosmetics.', function () { bgCongress(); scroll(900, 560, 1.1, ['COSMETICS', 'must be safe']); check(1500, 480, 1.1); paperGrain(); });
+S('ll10', 'So, every time you read a warning label on your makeup,', function () { bgBathroom(); tube(800, 900, 1.6, 'MASCARA', '#d9d0e8'); warning(1350, 500, 0.7, 'LABEL'); paperGrain(); });
+S('ll11', "that's partly thanks to the women who went blind trying to look pretty.", function () { bgWhite(); [560, 960, 1360].forEach((x, i) => lady(x, GY, 560, { style: 'modern', dress: ['#b06b8f', '#7d5ba6', '#c96a4b'][i], mood: 'sad' })); paperGrain(); });
+
+// ---------------- 12. LEAD HAIR DYE ----------------
+S('d00', 'So, problem solved in 1938, right? Laws, labels, safety, the end.', function () { chapter('lead hair dye', '#12'); });
+S('d01', 'Not quite. Remember lead? The stuff that wrecked faces in the 1700s?', function () { bgWhite(); pbTile(650, 540, 1.3); lady(1300, GY, 580, { dress: '#c43b3b', paleFace: true, blotches: true, mood: 'sad' }); paperGrain(); });
+S('d02', "For decades, some men's hair dyes in the United States, the kind that slowly darken grey hair over a few weeks,", function () { bgBathroom(); gent(700, GY, 620, { hat: 'none', coat: '#3b4a6b', mood: 'happy', hairColor: '#9a9a9a', pose: 'hold' }); bottle(1200, 900, 1.3, { color: '#4a3a2a', label: 'HAIR DYE' }); paperGrain(); });
+S('d03', 'used a lead compound called lead acetate.', function () { bgWhite(); pbTile(960, 480, 1.5); caption('LEAD ACETATE'); paperGrain(); });
+S('d04', 'It was approved back in 1980, when people thought the small amount absorbed through the scalp was harmless.', function () { bgWhite(); calendar(700, 560, 1.2, '1980', 'APPROVED'); check(1350, 520, 1.1); paperGrain(); });
+S('d05', "Then the research kept piling up showing that there's no safe level of lead, especially for kids,", function () { big(['NO SAFE LEVEL', 'OF LEAD'], { color: ['#d23c3c', '#111'] }); });
+S('d06', "who could pick it up from towels, pillows, or just touching their dad's hair.", function () { room({ floorY: 800 }); gent(800, GY, 620, { hat: 'none', coat: '#3b4a6b', mood: 'happy', hairColor: '#2a2018', flip: true }); inkPerson(1150, GY, 340, { outfit: 'tshirt', shirt: '#e8b04b', mood: 'happy', pose: 'cheer' }); paperGrain(); });
+S('d07', 'The US finally pulled the approval in 2018, and companies had until 2022 to get it out.', function () { bgWhite(); calendar(650, 560, 1.1, '2018', 'BANNED'); arrowR(900, 560, 1100, 560, '#111'); calendar(1350, 560, 1.1, '2022', 'GONE'); paperGrain(); });
+S('d08', 'Twenty twenty-two.', function () { big(['2022'], { color: '#d23c3c', size: 260 }); });
+S('d09', 'So the same poison that was killing aristocrats when powdered wigs were in fashion', function () { bgPalace(); gent(800, GY, 620, { hat: 'none', coat: '#5a3b6b', mood: 'happy' }); wig(800, 360, 0.75); lady(1250, GY, 600, { dress: '#c43b3b', paleFace: true, mood: 'happy' }); paperGrain(); });
+S('d10', 'was legally on store shelves while you were watching YouTube.', function () { bgWhite(); phoneYT(800, 560, 1.4); mascot(1350, GY, 520, { pose: 'scared', mood: 'worried', flip: true }); paperGrain(); });
+S('d11', 'Possibly this channel. Hopefully this channel.', function () { bgWhite(); mascot(600, GY, 560, { pose: 'cheer', mood: 'happy' }); subscribeBtn(1250, 520, 1.4); paperGrain(); });
+
+// ---------------- 13. MERCURY CREAMS ----------------
+S('m00', "And the last one isn't history at all.", function () { chapter('mercury creams', '#13'); });
+S('m01', 'Remember mercury? The stuff that made hat makers shake?', function () { bgWhite(); pbTile(650, 520, 1.3, 'Hg', 'MERCURY', '#c8c8d0'); gent(1300, GY, 580, { hat: 'felt', coat: '#7a6a55', mood: 'worried', shaky: true }); paperGrain(); });
+S('m02', 'Mercury also lightens skin, by blocking the pigment your body makes.', function () { bgWhite(); tube(700, 880, 1.6, 'CREAM'); text(1000, 590, '+', 120, { font: 'MARK' }); pbTile(1350, 540, 1.1, 'Hg', 'MERCURY', '#c8c8d0'); paperGrain(); });
+S('m03', 'So, even today, there are illegal skin-lightening creams sold around the world,', function () { bgWhite(); worldMap(960, 540, 1.6); [[700, 470], [960, 560], [1150, 450], [1300, 620], [820, 700]].forEach(([x, y]) => pin(x, y, 0.9)); caption('TODAY'); paperGrain(); });
+S('m04', 'often online or without proper labels, that contain mercury.', function () { bgWhite(); phoneYT(650, 560, 1.3); tube(1250, 880, 1.4, '???'); paperGrain(); });
+S('m05', 'The World Health Organization has repeatedly warned about them.', function () { bgWhite(); warning(960, 470, 1.3, 'HEALTH WARNING'); paperGrain(); });
+S('m06', 'The mercury gets absorbed through the skin and can damage the kidneys and the nervous system,', function () { bgBathroom(); lady(800, GY, 620, { style: 'modern', dress: '#c96a4b', mood: 'sad' }); tube(1300, 880, 1.1, 'CREAM'); caption('KIDNEYS + NERVES'); paperGrain(); });
+S('m07', 'and it can even affect people living in the same house.', function () { room({ floorY: 800 }); lady(650, GY, 580, { style: 'modern', dress: '#c96a4b', mood: 'worried' }); gent(1050, GY, 580, { hat: 'none', coat: '#3b4a6b', mood: 'worried', mustache: false }); inkPerson(1400, GY, 320, { outfit: 'tshirt', shirt: '#e8b04b', mood: 'worried' }); paperGrain(); });
+S('m08', 'Health agencies in the US, Europe and elsewhere still regularly find and seize these products.', function () { bgWhite(); tube(800, 880, 1.6, 'CREAM'); redX(800, 560, 1.1); gent(1400, GY, 580, { labcoat: true, glasses: true, hat: 'none', mustache: false, mood: 'neutral', pose: 'point', flip: true }); paperGrain(); });
+S('m09', 'So, the next time someone says people in the past were so dumb for putting poison on their faces, maybe hold that thought.', function () { narr(['hold that', 'thought'], { pose: 'point', mood: 'neutral' }); });
+S('m10', 'The poison is just better at hiding now.', function () { bgBathroom(); tube(960, 900, 1.8, 'CREAM'); caption('BETTER AT HIDING'); paperGrain(); });
+
+// ---------------- OUTRO ----------------
+S('o01', 'So, lead around your eyes, deadly nightshade in them, more lead on your face,', function () { bgWhite(); pbTile(450, 540, 1); nightshade(960, 820, 1.5); jar(1470, 680, 1.3, { label: 'CERUSE' }); paperGrain(); });
+S('o02', 'arsenic in your snacks and your dresses, fire under your skirt,', function () { bgWhite(); waferBox(450, 720, 1.1); lady(960, GY, 520, { style: 'crinoline', dress: '#3fae5c', mood: 'happy' }); fire(1470, 760, 1.3, true); paperGrain(); });
+S('o03', 'mercury in your hat, radium on your lips, and X-rays on your legs.', function () { bgWhite(); feltHat(450, 640, 1.2); radiumJar(960, 820, 1.4); xray(1300, 960, 0.9); paperGrain(); });
+S('o04', 'Humans will do absolutely anything to look good.', function () { bgPalace(); lady(760, GY, 620, { dress: '#c43b3b', paleFace: true, mood: 'happy', pose: 'cheer' }); mirror(1350, 520, 1.1); paperGrain(); });
+S('o05', 'And as you just saw, we still do.', function () { bgBathroom(); lady(760, GY, 620, { style: 'modern', dress: '#e7a6b8', mood: 'happy', pose: 'hold' }); tube(1250, 880, 1.1, 'CREAM'); mirror(1600, 480, 0.9); paperGrain(); });
+S('o06', 'We just do it with a few more labels, and we read even fewer of them.', function () { narr(['more labels,', 'fewer readers'], { pose: 'point', mood: 'happy' }); });
+S('o07', "Anyway, YouTube thinks you'll like this video next, so click it.", function () { bgWhite(); phoneYT(1200, 560, 1.4); mascot(550, GY, 560, { pose: 'point', mood: 'happy' }); arrowR(800, 520, 1000, 520, '#d23c3c'); paperGrain(); });
+S('o08', 'And subscribe, before someone invents beauty trend number fourteen.', function () { bgWhite(); mascot(560, GY, 560, { pose: 'cheer', mood: 'happy' }); subscribeBtn(1250, 520, 1.5); text(1250, 760, 'trend #14 loading...', 54, { color: '#555' }); paperGrain(); });
+
+module.exports = L;

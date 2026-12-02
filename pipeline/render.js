@@ -13,7 +13,7 @@ const out = path.join(proj, 'out', 'frames');
 fs.mkdirSync(out, { recursive: true });
 
 const rough = fs.readFileSync(require.resolve('roughjs/bundled/rough.js', { paths: [ROOT] }), 'utf8');
-const lib = ['draw.js', 'ink.js'].map((f) => fs.readFileSync(path.join(ROOT, 'lib', f), 'utf8')).join('\n');
+const lib = ['draw.js', 'ink.js', 'kit_a.js'].map((f) => fs.readFileSync(path.join(ROOT, 'lib', f), 'utf8')).join('\n');
 const font = (pkg, file) => fs.readFileSync(path.join(ROOT, 'node_modules', '@fontsource', pkg, 'files', file)).toString('base64');
 const HAND = font('architects-daughter', 'architects-daughter-latin-400-normal.woff2');
 const MARK = font('permanent-marker', 'permanent-marker-latin-400-normal.woff2');
