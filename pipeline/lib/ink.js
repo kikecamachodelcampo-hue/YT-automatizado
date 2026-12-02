@@ -148,3 +148,19 @@ function inkCard(t, { size = 64, icon = null } = {}) {
   text(960, 560, t, size, { color: '#333333', spacing: 3 });
   if (icon) icon();
 }
+
+// ---------- Channel A mascot: plain stick figure + round glasses + red scarf ----------
+function mascot(x, gy, s, { pose = 'stand', mood = 'happy', flip = false } = {}) {
+  inkPerson(x, gy, s, { pose, mood, outfit: 'stick', flip });
+  group(flip ? `translate(${2 * x} 0) scale(-1 1)` : '', () => {
+    const P = POSES[pose] || POSES.stand, drop = P.seated ? s * 0.33 : 0;
+    const r = s * 0.17, hy = gy - s + r + drop, sy = hy + r + s * 0.01, LW = Math.max(3, s * 0.009);
+    // glasses
+    [-1, 1].forEach(sd => rawPath(`M${x + sd * r * 0.3 - r * 0.22} ${hy + r * 0.02} a ${r * 0.22} ${r * 0.22} 0 1 0 ${r * 0.44} 0 a ${r * 0.22} ${r * 0.22} 0 1 0 ${-r * 0.44} 0`, { width: LW * 0.8 }));
+    rawLine([[x - r * 0.08, hy - r * 0.02], [x + r * 0.08, hy - r * 0.02]], { width: LW * 0.8 });
+    // red scarf: wrap + hanging tail
+    rawPath(`M${x - r * 0.45} ${sy - r * 0.18} Q ${x} ${sy + r * 0.12} ${x + r * 0.45} ${sy - r * 0.18} L${x + r * 0.42} ${sy + r * 0.06} Q ${x} ${sy + r * 0.34} ${x - r * 0.42} ${sy + r * 0.06} Z`, { fill: '#d23c3c', width: LW * 0.8 });
+    rawPath(`M${x + r * 0.15} ${sy + r * 0.15} L${x + r * 0.32} ${sy + r * 0.95} L${x + r * 0.58} ${sy + r * 0.88} L${x + r * 0.38} ${sy + r * 0.1} Z`, { fill: '#d23c3c', width: LW * 0.8 });
+    rawLine([[x + r * 0.3, sy + r * 0.9], [x + r * 0.27, sy + r * 1.02]], { stroke: '#d23c3c', width: LW }); rawLine([[x + r * 0.45, sy + r * 0.88], [x + r * 0.47, sy + r * 0.99]], { stroke: '#d23c3c', width: LW });
+  });
+}
