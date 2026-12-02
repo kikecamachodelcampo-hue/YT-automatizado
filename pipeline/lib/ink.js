@@ -132,6 +132,7 @@ function inkPerson(x, gy, s, { pose = 'stand', mood = 'neutral', outfit = 'stick
     if (hair === 'long') {
       rawPath(`M${x - r * 1.05} ${hy + r * 1.3} Q ${x - r * 1.25} ${hy - r * 1.3} ${x} ${hy - r * 1.1} Q ${x + r * 1.25} ${hy - r * 1.3} ${x + r * 1.05} ${hy + r * 1.3} L${x + r * 0.75} ${hy + r * 1.25} Q ${x + r * 0.9} ${hy - r * 0.2} ${x + r * 0.2} ${hy - r * 0.5} Q ${x - r * 0.9} ${hy - r * 0.2} ${x - r * 0.75} ${hy + r * 1.25} Z`, { fill: hairColor || PAL.hair, width: 2 });
     }
+    if (window.EXPR && mood !== 'none' && typeof exprFace === 'function') { exprFace(x, hy, r, LW, { mood: ({ confused: 'worried' })[mood] || mood, blink: blinkAt(window.T || 0, 3.3, (Math.abs(x) % 97) / 30), look: window.LOOK || 0 }); return; }
     // face: small dot eyes, thin mouth (Ink in-video style)
     const ey = hy + r * 0.02, ex = r * 0.3;
     [-1, 1].forEach(sd => el('ellipse', { cx: x + sd * ex, cy: ey, rx: r * 0.07, ry: r * 0.1, fill: INKC }));

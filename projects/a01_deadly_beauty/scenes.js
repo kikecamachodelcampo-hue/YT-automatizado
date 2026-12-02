@@ -2,7 +2,7 @@
 // Draw functions run in the browser with the globals from pipeline/lib/{draw,ink,kit_a}.js.
 /* eslint-disable no-undef */
 const L = [];
-const S = (id, text, draw) => L.push({ id, text, draw });
+const S = (id, text, draw, extra = {}) => L.push({ id, text, draw, ...extra });
 const GY = 960;
 
 // ---------------- INTRO ----------------
@@ -13,6 +13,11 @@ S('i04', 'And the worst part? Most of them knew something was a little off.', fu
 S('i05', 'They just looked too good to stop.', function () { bgPalace(); lady(760, GY, 600, { dress: '#c43b3b', mood: 'happy', paleFace: true }); mirror(1300, 520, 1.2); bubble(1000, 230, 'stunning.'); paperGrain(); });
 S('i06', 'So here are the beauty trends that slowly killed people,', function () { big(['BEAUTY TRENDS', 'THAT KILLED'], { color: ['#111', '#d23c3c'], size: 140 }); });
 S('i07', "starting with the mildly terrible, and ending with a couple that, uncomfortably, aren't fully history yet.", function () { narr(['...some are', 'not history', 'yet'], { pose: 'scared', mood: 'worried' }); });
+
+S('i08', "In this video, we're taking a trip through five thousand years of beauty.", function () { bgWhite(); rawLine([[200, 600], [1720, 600]], { width: 8 }); arrowR(1600, 600, 1740, 600, '#111'); text(260, 680, '3000 BC', 50, {}); text(1640, 680, 'TODAY', 50, {}); mascot(960, 520, 360, { pose: 'point', mood: 'happy' }); paperGrain(0.04); });
+S('i09', 'From the eyeliner of ancient Egypt, to Renaissance eye drops, Victorian arsenic, radioactive makeup, and X-ray salons.', function () { bgWhite(); rawLine([[150, 760], [1770, 760]], { width: 8 }); [[300, 'EGYPT'], [620, 'ITALY'], [940, 'VICTORIANS'], [1260, 'RADIUM'], [1580, 'X-RAYS']].forEach(([x, l], i) => { C(x, 760, 22, { fill: '#d23c3c', width: 4 }); text(x, 850, l, 44, { font: 'MARK', spacing: 0 }); }); lady(300, 640, 300, { style: 'egypt', bob: true, liner: true, mood: 'happy' }); eyeBig(620, 520, 0.35, { pupil: 0.9 }); bottle(940, 640, 0.8, { color: '#b9d4a6', skull: true, label: 'As' }); radiumJar(1260, 650, 0.8); xray(1500, 690, 0.45); paperGrain(0.04); });
+S('i10', 'For each one, you will find out what people did, why on earth they did it, and what it actually did to their bodies.', function () { bgWhite(); [['WHAT', '#111'], ['WHY?!', '#d23c3c'], ['WHAT IT DID', '#3a8fd0']].forEach(([l, c], i) => { const x = 420 + i * 540; el('rect', { x: x - 230, y: 300, width: 460, height: 300, rx: 24, fill: '#fff', stroke: INKC, 'stroke-width': 6 }); text(x, 480, l, l.length > 6 ? 58 : 74, { font: 'MARK', color: c, spacing: 0 }); }); mascot(960, 1060, 380, { pose: 'cheer', mood: 'happy' }); paperGrain(0.04); });
+S('i11', 'And stick around until the end, because the last two are still with us, and one of them was legally sold in stores until 2022.', function () { bgWhite(); mascot(560, GY, 560, { pose: 'point', mood: 'worried' }); calendar(1250, 520, 1.3, '2022', 'STILL SOLD'); paperGrain(0.04); });
 
 // ---------------- 1. KOHL ----------------
 S('k00', "Let's start at the beginning.", function () { chapter('lead eyeliner', '#1'); });
@@ -196,7 +201,13 @@ S('o03', 'mercury in your hat, radium on your lips, and X-rays on your legs.', f
 S('o04', 'Humans will do absolutely anything to look good.', function () { bgPalace(); lady(760, GY, 620, { dress: '#c43b3b', paleFace: true, mood: 'happy', pose: 'cheer' }); mirror(1350, 520, 1.1); paperGrain(); });
 S('o05', 'And as you just saw, we still do.', function () { bgBathroom(); lady(760, GY, 620, { style: 'modern', dress: '#e7a6b8', mood: 'happy', pose: 'hold' }); tube(1250, 880, 1.1, 'CREAM'); mirror(1600, 480, 0.9); paperGrain(); });
 S('o06', 'We just do it with a few more labels, and we read even fewer of them.', function () { narr(['more labels,', 'fewer readers'], { pose: 'point', mood: 'happy' }); });
-S('o07', "Anyway, YouTube thinks you'll like this video next, so click it.", function () { bgWhite(); phoneYT(1200, 560, 1.4); mascot(550, GY, 560, { pose: 'point', mood: 'happy' }); arrowR(800, 520, 1000, 520, '#d23c3c'); paperGrain(); });
-S('o08', 'And subscribe, before someone invents beauty trend number fourteen.', function () { bgWhite(); mascot(560, GY, 560, { pose: 'cheer', mood: 'happy' }); subscribeBtn(1250, 520, 1.5); text(1250, 760, 'trend #14 loading...', 54, { color: '#555' }); paperGrain(); });
+S('o07', "If you enjoyed this, hit that like button. It genuinely helps the channel more than you'd think.", function () { bgWhite(); mascot(560, GY, 560, { pose: 'point', mood: 'happy' }); likeButton(1250, 520, 1.6, false); paperGrain(0.04); });
+S('o08', 'And subscribe for more dark and weird history like this.', function () { bgWhite(); mascot(560, GY, 560, { pose: 'cheer', mood: 'happy' }); subscribeBtn(1250, 520, 1.6); paperGrain(0.04); });
+S('o09', 'Let me know in the comments which trend you would have fallen for.', function () { bgWhite(); commentBox(1150, 520, 1.3, 'I would totally eat the wafers...'); mascot(450, GY, 520, { pose: 'point', mood: 'happy' }); paperGrain(0.04); });
+S('o10', "Me? Definitely the arsenic wafers. They had 'safe' right there on the box.", function () { bgWhite(); waferBox(650, 760, 1.4); mascot(1350, GY, 600, { pose: 'hold', mood: 'happy', flip: true }); wafer(1180, 640, 1.3); paperGrain(0.04); });
+S('o11', "YouTube thinks you'll like this video next, so click it. See you there.", function () { endScreen(); }, { hold: 9 });
 
+// hand-animated key scenes (draw(t)) override the static drawing for the same id
+const O = require('./anim_overrides.js');
+L.forEach((sc) => { if (O[sc.id]) sc.draw = O[sc.id]; });
 module.exports = L;

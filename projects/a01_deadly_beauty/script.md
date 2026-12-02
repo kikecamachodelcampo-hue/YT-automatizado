@@ -13,6 +13,9 @@
 **[INTRO]**
 Today, if a beauty product hurts you, you leave a one-star review. For most of history, you just died, and then everyone bought more of it. People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire. And the worst part? Most of them knew something was a little off. They just looked too good to stop. So here are the beauty trends that slowly killed people, starting with the mildly terrible, and ending with a couple that, uncomfortably, aren't fully history yet.
 
+**[INTRO: WHAT YOU'LL SEE]**
+In this video, we're taking a trip through five thousand years of beauty. From the eyeliner of ancient Egypt, to Renaissance eye drops, Victorian arsenic, radioactive makeup, and X-ray salons. For each one, you will find out what people did, why on earth they did it, and what it actually did to their bodies. And stick around until the end, because the last two are still with us, and one of them was legally sold in stores until 2022.
+
 **[0. ANCIENT EGYPT: LEAD EYELINER, WITH A TWIST]**
 Let's start at the beginning. Ancient Egypt. Everybody, and I mean everybody, rich or poor, man or woman, wore thick black eyeliner called kohl. And the main ingredient in a lot of it? Lead. Ground-up lead minerals, mixed with fat, painted right around your eyes, every single day, for thousands of years. Sounds like a disaster. But here's the weird part. In 2010, French chemists recreated those lead compounds and tested them on skin cells. They found that tiny amounts actually triggered the cells to produce nitric oxide, which helps the immune system fight off bacteria. In a world with dirty water, flies everywhere and no antibiotics, eye infections were a real killer, and that eyeliner may have helped protect against them. So, Egyptian makeup was toxic, but possibly also medicine. Which is the most Egyptian thing ever. Don't try it at home. Seriously. Lead is still lead.
 
@@ -53,7 +56,9 @@ So, problem solved in 1938, right? Laws, labels, safety, the end. Not quite. Rem
 And the last one isn't history at all. Remember mercury? The stuff that made hat makers shake? Mercury also lightens skin, by blocking the pigment your body makes. So, even today, there are illegal skin-lightening creams sold around the world, often online or without proper labels, that contain mercury. The World Health Organization has repeatedly warned about them. The mercury gets absorbed through the skin and can damage the kidneys and the nervous system, and it can even affect people living in the same house. Health agencies in the US, Europe and elsewhere still regularly find and seize these products. So, the next time someone says people in the past were so dumb for putting poison on their faces, maybe hold that thought. The poison is just better at hiding now.
 
 **[OUTRO]**
-So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. And as you just saw, we still do. We just do it with a few more labels, and we read even fewer of them. Anyway, YouTube thinks you'll like this video next, so click it. And subscribe, before someone invents beauty trend number fourteen.
+So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. And as you just saw, we still do. We just do it with a few more labels, and we read even fewer of them. If you enjoyed this, hit that like button. It genuinely helps the channel more than you'd think. And subscribe for more dark and weird history like this. Let me know in the comments which trend you would have fallen for. Me? Definitely the arsenic wafers. They had 'safe' right there on the box. YouTube thinks you'll like this video next, so click it. See you there.
+
+*(Pantalla final de ~10 s para los elementos de YouTube: vídeo sugerido + botón de suscripción.)*
 
 ---
 
