@@ -24,7 +24,7 @@ def load(path):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('project')
     ap.add_argument('--music', default=os.path.join(HERE, 'assets', 'music', 'quirky_loop.wav'))
-    ap.add_argument('--music-gain', type=float, default=0.16)
+    ap.add_argument('--music-gain', type=float, default=0.07)
     ap.add_argument('--out', default='video_final.mp4')
     ap.add_argument('--limit', type=int, default=0, help='only the first N scenes (for previews)')
     a = ap.parse_args()
@@ -59,7 +59,7 @@ def main():
         c = np.cumsum(np.concatenate([[0.0], x.astype(np.float64)])); y = (c[w:] - c[:-w]) / w
         pad = (len(x) - len(y)); return np.concatenate([np.full(pad // 2, y[0]), y, np.full(pad - pad // 2, y[-1])]).astype(np.float32)
     win = int(0.05 * SR); env = np.sqrt(np.maximum(0, movavg(voice ** 2, win)))
-    env = env / (env.max() or 1); duck = 1 - 0.6 * np.clip(env * 4, 0, 1)
+    env = env / (env.max() or 1); duck = 1 - 0.7 * np.clip(env * 4, 0, 1)
     sm = int(0.25 * SR); duck = movavg(duck, sm)
     fade = np.ones(n); fl = int(2 * SR); fade[-fl:] = np.linspace(1, 0, fl); fade[:int(0.5 * SR)] = np.linspace(0, 1, int(0.5 * SR))
     mix = voice * 1.0 + fx + mus * a.music_gain * duck * fade
