@@ -140,7 +140,30 @@ Herramienta: `python3 -I pipeline/tools/analyze_ref.py <url> <carpeta>` descarga
 
 **Lecciones para el canal de dinero (estilo Kelevin):** la misma fórmula sirve tal cual. Por ejemplo, "Rich People Who Lost Everything", "Famous Billionaires' Worst Money Decisions", "Money Myths That Turned Out True". Personas o mitos conocidos → el dato sorprendente → chiste → cierre irónico.
 
-## 8. Cómo lo replicamos
+## 8. El nicho "¿Cuánto sobrevivirías…?" (canal 3)
+
+Analizados: *How Long You'd Last in Every Prehistoric Era* (Fossil, 13,8M, transcripción + storyboard) y *How Long Would You Survive in Every Era of Earth?* (Ink, 1,7M, transcripción completa).
+
+**Fórmula común**
+1. **Premisa de juego** en los primeros 20 s: una máquina del tiempo atascada o rota. En la versión de Ink, *solo avanza cuando estás a punto de morir*, lo que encadena las etapas con tensión.
+2. **Reglas claras**: "just you, no tools, no equipment", "only the clothes you're wearing". El espectador juega mentalmente.
+3. **Marcador repetido**: "You lasted 2 minutes" (Ink) o una tier list S/A/B… (Fossil). Da ritmo y ganas de ver la siguiente etapa.
+4. **La misma lista de comprobación en cada etapa**: ¿puedes respirar (oxígeno %)? ¿temperatura? ¿agua potable? ¿comida (calorías concretas: "trilobites de 30 calorías cada uno")? ¿depredadores? → veredicto.
+5. **Cebo de final**: "the best stop of all is the last place you'd expect" o "there's something smaller that is scarier" (otros humanos).
+6. **Cierre con moraleja** (Ink): "you survived because there were other people there… they're the only reason you're still here".
+
+**Visual:** Fossil apenas usa animación propia (paleoarte, mapas, % en grande, siluetas para comparar tamaños, tier list). Es decir: **en este nicho el formato importa más que la calidad de imagen**.
+
+**Saturación (búsqueda del 2 dic 2026):**
+- "Every prehistoric era / every era of Earth" → **saturado**. Las copias de canales pequeños con el mismo título tienen **cero vídeos >1M de 12**. **Copiar el título no funciona.**
+- Vida medieval ("survive in medieval times") → **8 de 12 >1M**, con canales variados (Premodernist 7M, MedievalMadness 3,9M).
+- Morir en cada planeta → 8 de 12 >1M (The Paint Explainer, monigotes, 13,3M).
+- "How long would you survive without / drinking only ___" → 11 de 12 >1M (WatchData, comparaciones).
+- Roma antigua → 1 de 12 (aún poco explotado; "Why You Wouldn't Survive The Roman Empire", 2,4M).
+
+**Decisión para el primer vídeo:** mismo formato con un escenario con demanda demostrada y sin copias en estilo monigote → **"How Long Would You Survive as a Medieval Peasant?"**. Historia en 2.ª persona (despiertas en una aldea de 1347), marcador "You lasted…" por etapas (primer día, agua, comida, el señor feudal, el invierno, la peste…) y cierre con moraleja. Saga posible: Roma antigua, Egipto, Vikingos, Revolución Industrial…
+
+## 9. Cómo lo replicamos
 
 | Tipo de escena | Cómo | Coste |
 |---|---|---|

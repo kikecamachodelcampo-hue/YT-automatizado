@@ -58,7 +58,11 @@ def main():
     os.makedirs(out, exist_ok=True)
     vid = re.search(r'(?:v=|youtu\.be/)([\w-]{11})', url).group(1)
     meta = json.load(urllib.request.urlopen(f'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={vid}&format=json'))
-    urllib.request.urlretrieve(f'https://i.ytimg.com/vi/{vid}/maxresdefault.jpg', os.path.join(out, 'thumb.jpg'))
+    for q in ('maxresdefault', 'sddefault', 'hqdefault'):
+        try:
+            urllib.request.urlretrieve(f'https://i.ytimg.com/vi/{vid}/{q}.jpg', os.path.join(out, 'thumb.jpg')); break
+        except Exception:
+            continue
     base = os.path.join(out, 'v')
     for _ in range(2):
         run(['yt-dlp', '-q', '--skip-download', '--write-auto-subs', '--sub-langs', 'en-orig,en', '--sub-format', 'vtt', '-o', base, url])
