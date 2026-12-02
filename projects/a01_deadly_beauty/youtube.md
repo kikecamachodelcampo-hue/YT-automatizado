@@ -13,22 +13,22 @@
 For most of history, looking good could slowly kill you. Lead face paint, arsenic snacks, poisonous green dresses, skirts that caught fire, radioactive makeup, X-ray hair removal… and a couple of deadly beauty trends that aren't fully history yet.
 
 00:00 Intro
-01:03 #1 Lead eyeliner (Ancient Egypt)
-02:06 #2 Deadly nightshade
-03:03 #3 Lead face paint
-04:10 #4 Arsenic wafers
-05:06 #5 Arsenic green
-06:14 #6 Crinoline fires
-07:10 #7 Mercury hats
-07:54 #8 Corsets (plot twist)
-08:35 #9 Radioactive makeup
-09:33 #10 X-ray hair removal
-10:38 #11 Lash Lure
-11:34 #12 Lead hair dye
-12:39 #13 Mercury creams
-13:30 Outro
+00:59 #1 Lead eyeliner (Ancient Egypt)
+01:59 #2 Deadly nightshade
+02:54 #3 Lead face paint
+03:58 #4 Arsenic wafers
+04:52 #5 Arsenic green
+05:57 #6 Crinoline fires
+06:50 #7 Mercury hats
+07:33 #8 Corsets (plot twist)
+08:12 #9 Radioactive makeup
+09:07 #10 X-ray hair removal
+10:09 #11 Lash Lure
+11:03 #12 Lead hair dye
+12:03 #13 Mercury creams
+12:52 Outro
 
-*(Tiempos reales del vídeo final v2, 14:25. Pantalla final en los últimos ~12 s: añadir ahí en YouTube Studio el vídeo sugerido y el botón de suscripción.)*
+*(Tiempos reales del vídeo final v3, 13:56. Pantalla final en los últimos ~10 s: añadir ahí en YouTube Studio el elemento "Suscribirse".)*
 
 Sources & further reading:
 - Tapsoba et al. (2010), "Finding out Egyptian gods' secret using analytical chemistry", Analytical Chemistry: lead compounds in ancient Egyptian eye makeup
