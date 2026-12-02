@@ -166,72 +166,101 @@ function thickLine(x1, y1, x2, y2, color, w) {
 }
 
 function face(hx, hy, r, mood) {
-  const ey = hy - r * 0.05, ex = r * 0.3, ed = r * 0.16;
-  const eye = (x) => ellipse(x, ey, ed, ed * 1.25, fillS(INK, { stroke: 'none' }));
-  const brow = (x, tilt) => line(x - r * 0.14, ey - r * 0.3 - tilt, x + r * 0.14, ey - r * 0.3 + tilt, { strokeWidth: 4 });
+  const ey = hy - r * 0.08, ex = r * 0.32;
+  const eye = (x) => { el('ellipse', { cx: x, cy: ey, rx: r * 0.085, ry: r * 0.12, fill: INK }); el('circle', { cx: x + r * 0.03, cy: ey - r * 0.05, r: r * 0.025, fill: '#fff' }); };
+  const brow = (x, tilt) => rawLine([[x - r * 0.14, ey - r * 0.3 - tilt], [x + r * 0.14, ey - r * 0.3 + tilt]], { width: 4.5 });
   eye(hx - ex); eye(hx + ex);
-  const my = hy + r * 0.38;
+  const my = hy + r * 0.4, w = { width: 4.5 };
   switch (mood) {
-    case 'happy': path(`M${hx - r * 0.28} ${my - r * 0.08} Q ${hx} ${my + r * 0.22} ${hx + r * 0.28} ${my - r * 0.08}`, { strokeWidth: 4 }); break;
-    case 'big': path(`M${hx - r * 0.3} ${my - r * 0.1} Q ${hx} ${my + r * 0.35} ${hx + r * 0.3} ${my - r * 0.1} Z`, fillS('#c0392b', { strokeWidth: 4 })); break;
-    case 'sad': path(`M${hx - r * 0.22} ${my + r * 0.06} Q ${hx} ${my - r * 0.12} ${hx + r * 0.22} ${my + r * 0.06}`, { strokeWidth: 4 }); brow(hx - ex, -r * 0.06); brow(hx + ex, r * 0.06); break;
-    case 'scared': ellipse(hx, my, r * 0.34, r * 0.3, fillS('#a8322a', { strokeWidth: 4 })); brow(hx - ex, -r * 0.08); brow(hx + ex, r * 0.08);
-      path(`M${hx + r * 0.85} ${hy - r * 0.45} q -14 26 0 32 q 14 -6 0 -32`, fillS('#7fc4f5', { strokeWidth: 2 })); break;
-    case 'cold': path(`M${hx - r * 0.25} ${my} l ${r * 0.1} -${r * 0.07} l ${r * 0.1} ${r * 0.07} l ${r * 0.1} -${r * 0.07} l ${r * 0.1} ${r * 0.07}`, { strokeWidth: 4 });
+    case 'happy': rawPath(`M${hx - r * 0.26} ${my - r * 0.06} Q ${hx} ${my + r * 0.2} ${hx + r * 0.26} ${my - r * 0.06}`, w); break;
+    case 'big': rawPath(`M${hx - r * 0.3} ${my - r * 0.1} Q ${hx} ${my + r * 0.38} ${hx + r * 0.3} ${my - r * 0.1} Z`, { ...w, fill: '#3a1a1a' }); rawPath(`M${hx - r * 0.14} ${my + r * 0.12} Q ${hx} ${my + r * 0.02} ${hx + r * 0.14} ${my + r * 0.12} Q ${hx} ${my + r * 0.2} ${hx - r * 0.14} ${my + r * 0.12} Z`, { fill: '#e8848c', width: 0 }); break;
+    case 'sad': rawPath(`M${hx - r * 0.2} ${my + r * 0.06} Q ${hx} ${my - r * 0.1} ${hx + r * 0.2} ${my + r * 0.06}`, w); brow(hx - ex, -r * 0.06); brow(hx + ex, r * 0.06); break;
+    case 'scared':
+      rawPath(`M${hx - r * 0.3} ${my - r * 0.02} Q ${hx - r * 0.3} ${my - r * 0.22} ${hx} ${my - r * 0.2} Q ${hx + r * 0.32} ${my - r * 0.2} ${hx + r * 0.3} ${my + r * 0.04} Q ${hx + r * 0.25} ${my + r * 0.3} ${hx} ${my + r * 0.28} Q ${hx - r * 0.3} ${my + r * 0.26} ${hx - r * 0.3} ${my - r * 0.02} Z`, { ...w, fill: '#3a1a1a' });
+      rawPath(`M${hx - r * 0.16} ${my + r * 0.2} Q ${hx} ${my + r * 0.05} ${hx + r * 0.18} ${my + r * 0.2} Q ${hx} ${my + r * 0.28} ${hx - r * 0.16} ${my + r * 0.2} Z`, { fill: '#e8848c', width: 0 });
+      rawLine([[hx - r * 0.24, my - r * 0.14], [hx + r * 0.24, my - r * 0.14]], { stroke: '#fff', width: 5 });
+      brow(hx - ex, -r * 0.08); brow(hx + ex, r * 0.08);
+      rawPath(`M${hx + r * 0.85} ${hy - r * 0.45} q -14 26 0 32 q 14 -6 0 -32`, { fill: '#7fc4f5', width: 2.5 }); break;
+    case 'cold': rawLine([[hx - r * 0.25, my], [hx - r * 0.15, my - r * 0.07], [hx - r * 0.05, my], [hx + r * 0.05, my - r * 0.07], [hx + r * 0.15, my], [hx + r * 0.25, my - r * 0.07]], w);
       brow(hx - ex, -r * 0.06); brow(hx + ex, r * 0.06);
-      ellipse(hx - r * 0.55, hy + r * 0.2, r * 0.22, r * 0.12, fillS('#9cc9f0', { stroke: 'none' })); ellipse(hx + r * 0.55, hy + r * 0.2, r * 0.22, r * 0.12, fillS('#9cc9f0', { stroke: 'none' })); break;
-    case 'confused': line(hx - r * 0.18, my, hx + r * 0.18, my - r * 0.06, { strokeWidth: 4 }); brow(hx - ex, r * 0.05); brow(hx + ex, -r * 0.1); break;
-    default: line(hx - r * 0.15, my, hx + r * 0.15, my, { strokeWidth: 4 });
+      el('ellipse', { cx: hx - r * 0.58, cy: hy + r * 0.18, rx: r * 0.12, ry: r * 0.07, fill: '#9cc9f0' }); el('ellipse', { cx: hx + r * 0.58, cy: hy + r * 0.18, rx: r * 0.12, ry: r * 0.07, fill: '#9cc9f0' }); break;
+    case 'confused': rawLine([[hx - r * 0.16, my], [hx + r * 0.16, my - r * 0.06]], w); brow(hx - ex, r * 0.05); brow(hx + ex, -r * 0.1); break;
+    default: rawLine([[hx - r * 0.13, my], [hx + r * 0.13, my]], w);
   }
 }
 
+// clean (non-rough) svg polyline helper
+function rawLine(pts, { stroke = INK, width = 5, fill = 'none', cap = 'round', join = 'round', close = false } = {}) {
+  const d = 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') + (close ? ' Z' : '');
+  return el('path', { d, stroke, 'stroke-width': width, fill, 'stroke-linecap': cap, 'stroke-linejoin': join });
+}
+function rawPath(d, { stroke = INK, width = 5, fill = 'none' } = {}) {
+  return el('path', { d, stroke, 'stroke-width': width, fill, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+}
+// cartoon glove hand: round fist with knuckle bumps
+function glove(x, y, d, color = '#ffffff', dir = 1) {
+  const r = d / 2;
+  rawPath(`M${x - r} ${y} a ${r} ${r} 0 1 0 ${2 * r} 0 a ${r} ${r} 0 1 0 ${-2 * r} 0`, { fill: color, width: 4 });
+  for (let i = -1; i <= 1; i++) rawPath(`M${x + dir * r * 0.55} ${y + i * r * 0.55} a ${r * 0.38} ${r * 0.38} 0 1 0 0.1 0`, { fill: color, width: 3.5 });
+  rawPath(`M${x - dir * r * 0.2} ${y - r * 0.2} q ${dir * r * 0.3} ${r * 0.1} ${dir * r * 0.45} ${r * 0.5}`, { width: 3 });
+}
+
 // person standing at (x, gy) = point between the feet on the ground; s = height in px
-function person(x, gy, s, { pose = 'stand', mood = 'neutral', flip = false, shirt = '#3d8fd6', pants = '#3b5f96', caveman = false, hands = '#ffffff', shiver = false } = {}) {
+function person(x, gy, s, { pose = 'stand', mood = 'neutral', flip = false, shirt = '#3d8fd6', pants = '#4a6fa5', caveman = false, hands = '#ffffff', shiver = false } = {}) {
   const P = POSES[pose] || POSES.stand;
   const drop = P.seated ? s * 0.33 : 0;
   group(flip ? `translate(${2 * x} 0) scale(-1 1)` : '', () => {
-    const r = s * 0.19;
-    const hy = gy - s + r + drop, sy = hy + r + s * 0.02, hipY = gy - s * 0.36 + drop;
-    const sh = (side) => [x + side * s * 0.085, sy + s * 0.025];
-    const hp = (side) => [x + side * s * 0.045, hipY];
-    // legs
+    const r = s * 0.21;                                   // big head
+    const hy = gy - s + r + drop;
+    const sy = hy + r + s * 0.015;                        // shoulders
+    const hipY = gy - s * 0.34 + drop;
+    const sh = (side) => [x + side * s * 0.085, sy + s * 0.03];
+    const hp = (side) => [x + side * s * 0.042, hipY];
+    // legs (clean jeans with outline)
     [['lL', -1], ['lR', 1]].forEach(([k, side]) => {
       const [hx0, hy0] = hp(side), [[kx, ky], [fx, fy]] = P[k];
       const knee = [hx0 + kx * s, hy0 + ky * s], foot = [hx0 + fx * s, hy0 + fy * s];
-      if (caveman) { line(hx0, hy0, ...knee, { strokeWidth: 6 }); line(...knee, ...foot, { strokeWidth: 6 }); ellipse(foot[0] + s * 0.02, foot[1], s * 0.06, s * 0.03, fillS('#7a5232', { strokeWidth: 3 })); }
-      else { thickLine(hx0, hy0, ...knee, pants, s * 0.07); thickLine(...knee, ...foot, pants, s * 0.07); ellipse(foot[0] + s * 0.025, foot[1] - s * 0.005, s * 0.085, s * 0.045, fillS('#ffffff', { strokeWidth: 4 })); }
+      const pts = [[hx0, hy0 - s * 0.02], knee, foot];
+      if (caveman) { rawLine(pts, { width: 6 }); }
+      else { rawLine(pts, { width: s * 0.075 + 9, cap: 'butt' }); rawLine(pts, { stroke: pants, width: s * 0.075, cap: 'butt' }); }
+      const fw = s * 0.1, fh = s * 0.045, fwd = (foot[0] >= hx0 - 2 ? 1 : -1) * (P.seated ? 1 : side) ;
+      const fxc = foot[0] + fwd * s * 0.025, fyc = foot[1] - fh * 0.2;
+      rawPath(`M${fxc - fw / 2} ${fyc + fh / 2} Q ${fxc - fw / 2} ${fyc - fh / 2} ${fxc} ${fyc - fh / 2} Q ${fxc + fw / 2} ${fyc - fh / 2} ${fxc + fw / 2} ${fyc + fh / 2} Z`,
+        { fill: caveman ? '#7a5232' : '#ffffff', width: 4 });
+      if (!caveman) rawLine([[fxc - fw / 2, fyc + fh * 0.25], [fxc + fw / 2, fyc + fh * 0.25]], { width: 3 });
     });
-    // arms (behind shirt)
     const arms = [['aL', -1], ['aR', 1]].map(([k, side]) => {
       const [sx0, sy0] = sh(side), [[ex, ey], [hx2, hy2]] = P[k];
-      const elbow = [sx0 + ex * s, sy0 + ey * s], hand = [sx0 + hx2 * s, sy0 + hy2 * s];
-      return { sx0, sy0, elbow, hand };
+      const k2 = 1.25; return { side, sx0, sy0, elbow: [sx0 + ex * s * k2, sy0 + ey * s * k2], hand: [sx0 + hx2 * s * k2, sy0 + hy2 * s * k2] };
     });
-    const drawArms = () => arms.forEach(({ sx0, sy0, elbow, hand }) => {
-      if (P.front && !caveman) { thickLine(sx0, sy0, ...elbow, shirt, s * 0.06); line(...elbow, ...hand, { strokeWidth: 6 }); }
-      else { line(sx0, sy0, ...elbow, { strokeWidth: 6 }); line(...elbow, ...hand, { strokeWidth: 6 }); }
+    const armLines = () => arms.forEach(({ sx0, sy0, elbow, hand }) => rawLine([[sx0, sy0], elbow, hand], { width: 6 }));
+    const sleeves = () => arms.forEach(({ side, sx0, sy0, elbow }) => {
+      const dx = elbow[0] - sx0, dy = elbow[1] - sy0, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+      const len = s * 0.075, w0 = s * 0.035, w1 = s * 0.045;
+      const nx = -uy, ny = ux, bx = sx0 - ux * s * 0.01, by = sy0 - uy * s * 0.01;
+      rawLine([[bx + nx * w0, by + ny * w0], [bx + ux * len + nx * w1, by + uy * len + ny * w1], [bx + ux * len - nx * w1, by + uy * len - ny * w1], [bx - nx * w0, by - ny * w0]], { fill: caveman ? '#a8743f' : shirt, width: 4.5, close: true });
     });
-    if (!P.front) drawArms();
-    // torso
+    if (!P.front) armLines();
+    // torso: loose T-shirt / fur tunic
+    const top = sy - s * 0.005, hem = hipY + s * 0.035;
     if (caveman) {
-      poly([[x - s * 0.1, sy], [x + s * 0.03, sy - s * 0.01], [x + s * 0.11, sy + s * 0.04], [x + s * 0.12, hipY + s * 0.06], [x + s * 0.04, hipY + s * 0.03], [x - s * 0.03, hipY + s * 0.07], [x - s * 0.11, hipY + s * 0.04]], fillS('#a8743f', { strokeWidth: 5 }));
-      line(x - s * 0.07, sy + s * 0.08, x - s * 0.04, sy + s * 0.12, { stroke: '#6b4a2f', strokeWidth: 3 }); line(x + s * 0.05, hipY - s * 0.05, x + s * 0.08, hipY - s * 0.01, { stroke: '#6b4a2f', strokeWidth: 3 });
+      rawLine([[x - s * 0.09, top + s * 0.01], [x + s * 0.02, top], [x + s * 0.1, top + s * 0.04], [x + s * 0.115, hem], [x + s * 0.05, hem - s * 0.025], [x, hem + s * 0.01], [x - s * 0.05, hem - s * 0.02], [x - s * 0.11, hem + s * 0.005]], { fill: '#a8743f', width: 4.5, close: true });
+      rawLine([[x - s * 0.05, top + s * 0.08], [x - s * 0.03, top + s * 0.11]], { stroke: '#6b4a2f', width: 3 });
+      rawLine([[x + s * 0.04, hem - s * 0.09], [x + s * 0.07, hem - s * 0.06]], { stroke: '#6b4a2f', width: 3 });
     } else {
-      poly([[x - s * 0.1, sy], [x + s * 0.1, sy], [x + s * 0.085, hipY + s * 0.02], [x - s * 0.085, hipY + s * 0.02]], fillS(shirt, { strokeWidth: 5 }));
-      if (!P.front) arms.forEach(({ sx0, sy0, elbow }) => { const t = 0.4; thickLine(sx0, sy0, sx0 + (elbow[0] - sx0) * t, sy0 + (elbow[1] - sy0) * t, shirt, s * 0.06); });
-      // redraw torso top edge to cover sleeve joins
-      poly([[x - s * 0.09, sy + 2], [x + s * 0.09, sy + 2], [x + s * 0.085, sy + s * 0.08], [x - s * 0.085, sy + s * 0.08]], fillS(shirt, { stroke: 'none' }));
-      line(x - s * 0.1, sy, x + s * 0.1, sy, { strokeWidth: 5 });
+      rawPath(`M${x - s * 0.035} ${top} L${x - s * 0.095} ${top + s * 0.015} Q ${x - s * 0.1} ${(top + hem) / 2} ${x - s * 0.105} ${hem} L${x + s * 0.105} ${hem} Q ${x + s * 0.1} ${(top + hem) / 2} ${x + s * 0.095} ${top + s * 0.015} L${x + s * 0.035} ${top} Q ${x} ${top + s * 0.03} ${x - s * 0.035} ${top} Z`, { fill: shirt, width: 4.5 });
+      rawPath(`M${x - s * 0.03} ${hem - s * 0.06} q ${s * 0.02} ${s * 0.02} ${s * 0.01} ${s * 0.05}`, { stroke: '#2b6cb0', width: 3 });
     }
-    if (P.front) drawArms();
-    arms.forEach(({ hand }) => circle(hand[0], hand[1], s * 0.045, fillS(hands, { strokeWidth: 4 })));
-    // head (flipped faces are mirrored, which is fine)
-    circle(x, hy, r * 2, fillS('#ffffff', { strokeWidth: 6 }));
+    sleeves();
+    if (P.front) armLines();
+    arms.forEach(({ side, hand }) => glove(hand[0], hand[1], s * 0.072, hands, side));
+    // head
+    rawPath(`M${x - r} ${hy} a ${r} ${r} 0 1 0 ${2 * r} 0 a ${r} ${r} 0 1 0 ${-2 * r} 0`, { fill: '#ffffff', width: 5.5 });
     if (caveman) {
-      path(`M${x - r * 1.0} ${hy - r * 0.05} Q ${x - r * 1.25} ${hy - r * 1.1} ${x - r * 0.3} ${hy - r * 1.15} Q ${x + r * 0.2} ${hy - r * 1.35} ${x + r * 0.8} ${hy - r * 0.95} Q ${x + r * 1.3} ${hy - r * 0.5} ${x + r * 1.0} ${hy + r * 0.05} Q ${x + r * 0.7} ${hy - r * 0.55} ${x + r * 0.1} ${hy - r * 0.6} Q ${x - r * 0.6} ${hy - r * 0.55} ${x - r * 1.0} ${hy - r * 0.05} Z`, fillS('#4a2e1a', { strokeWidth: 4 }));
+      rawPath(`M${x - r * 1.0} ${hy - r * 0.05} Q ${x - r * 1.25} ${hy - r * 1.1} ${x - r * 0.3} ${hy - r * 1.15} Q ${x + r * 0.2} ${hy - r * 1.35} ${x + r * 0.8} ${hy - r * 0.95} Q ${x + r * 1.3} ${hy - r * 0.5} ${x + r * 1.0} ${hy + r * 0.05} Q ${x + r * 0.7} ${hy - r * 0.55} ${x + r * 0.1} ${hy - r * 0.6} Q ${x - r * 0.6} ${hy - r * 0.55} ${x - r * 1.0} ${hy - r * 0.05} Z`, { fill: '#4a2e1a', width: 4 });
     }
     face(x, hy, r, mood);
-    if (shiver) [-1, 1].forEach(side => { for (let i = 0; i < 3; i++) { const bx = x + side * (s * 0.2 + i * 14), by = sy + s * 0.05 + i * 16; path(`M${bx} ${by} q ${side * 8} 8 0 16 q ${-side * 8} 8 0 16`, { strokeWidth: 3 }); } });
+    if (shiver) [-1, 1].forEach(side => { for (let i = 0; i < 3; i++) { const bx = x + side * (s * 0.2 + i * 14), by = sy + s * 0.05 + i * 16; rawPath(`M${bx} ${by} q ${side * 8} 8 0 16 q ${-side * 8} 8 0 16`, { width: 3 }); } });
   });
 }
 
