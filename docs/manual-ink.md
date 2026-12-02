@@ -1,4 +1,4 @@
-# Manual de producción: lo que hace Ink Explainer (y cómo replicarlo)
+# Manual de producción: canales de animación divulgativa virales (Ink Explainer, Kelevin…)
 
 Documento vivo: se amplía con cada vídeo de referencia analizado.
 
@@ -7,6 +7,9 @@ Vídeos analizados:
 2. *Your Entire Life as an Ancient Human* (m10wP37tWp4): miniatura y storyboard.
 3. *What Did Ancient Humans Do When It Rained All Week?* (SD7XyG2wd1k): miniatura, storyboard y **transcripción completa**.
 4. *Why Are We the Only Human Species Left?* (OCr6NteWSQ8): miniatura, storyboard (100 fotogramas) y **transcripción completa**.
+5. *Historical Myths That Turned Out To Be Real*, de **Kelevin** (tJLOLp_6klg): miniatura, storyboard y transcripción completa.
+
+Herramienta: `python3 -I pipeline/tools/analyze_ref.py <url> <carpeta>` descarga transcripción, miniatura y storyboard de cualquier vídeo de referencia.
 
 ---
 
@@ -94,7 +97,29 @@ Vídeos analizados:
 - **Final en espejo** con la frase del principio, más una moraleja sobre *nosotros*.
 - Tono: divulgativo, serio pero cercano, con humor visual (no verbal) en las imágenes.
 
-## 6. Cómo lo replicamos
+## 6. Vídeo 5: Kelevin, el modelo "humor + mascota"
+
+**Números:** 2.815 palabras, 14:30 min, **~194 palabras/min**, unos 8 temas (formato lista).
+
+**Guion: tono totalmente distinto al de Ink.**
+- **Narrador con personalidad**: sarcástico y coloquial ("Bro", "Sick.", "RIP, bro", "Just vibes."). Mete **un chiste cada 2–4 frases**, a menudo una **réplica al propio dato** ("sank in like butter, which seems like the opposite point to what he was trying to make").
+- **Estructura de cada mito:** lo que todo el mundo cree ("Obviously fake, right?") → "Well, Italy has a real one." → historia con **personajes y fechas** → **la prueba** (análisis de metal de 2001, radar, documentos: "receipts") → remate cómico.
+- **Rompe la cuarta pared:** habla con el espectador ("Oh, obviously, I knew that, you say. False."), se corrige en directo ("I lied."; "Was Pompeii before that? No…").
+- **Llamada a suscribirse escondida en un chiste** dentro del primer tema ("You'll have a better chance of pulling it out if you subscribe.") y un cierre que **manda a otro vídeo** ("if you like this video, you'll like this one even more").
+- Datos igual de concretos que en Ink (1180, Wang Yirong 1899, Hōkūleʻa 1976, 33 días), pero contados como **anécdota**.
+
+**Visual: mucho más sencillo que Ink, y aun así viral.**
+- **Mascota fija**: monigote con **sombrero amarillo**, presente en casi todas las escenas como "guía" que mira, reacciona o comenta. Es su sello de marca.
+- Dibujo **plano y simple** (colinas verdes, cielo, interiores básicos), con personajes de época (caballero, emperador, ángel) dibujados por encima.
+- Mezcla con **material real**: fotos (la espada en la roca, cráneos), cuadros históricos, capturas de Wikipedia o de artículos con la frase subrayada, mapas reales.
+- **Tarjeta de capítulo** en blanco con el título en negrita minúscula ("sword in stone", "Cyclops").
+- Rótulos grandes en blanco sobre la imagen ("Tiny doses do work", "walked up the") y **bocadillos** con chistes ("watch this!", "nooo..").
+- Cambios de plano muy rápidos sobre el mismo fondo (zoom a la cara de la mascota para la reacción).
+- **Miniatura:** 2 palabras gigantes en negro sobre fondo claro ("true myths") y la mascota haciendo la acción icónica (sacar la espada).
+
+**Por qué importa para nosotros:** demuestra que **no hace falta la calidad de ilustración de Ink** para tener millones de visitas. Lo que engancha es el **guion (humor + datos sorprendentes)** y una **mascota reconocible**. Este estilo es casi **100 % reproducible con código**: mascota, fondos simples, tarjetas y rótulos. Las fotos y documentos reales tendrían que ser de dominio público (por ejemplo, Wikimedia Commons con licencia libre), y siempre hay que comprobar la licencia de cada uno.
+
+## 7. Cómo lo replicamos
 
 | Tipo de escena | Cómo | Coste |
 |---|---|---|
