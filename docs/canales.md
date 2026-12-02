@@ -1,4 +1,11 @@
-# Los 3 canales: mismo proceso, estilo distinto
+# Los canales: mismo proceso, estilo distinto
+
+> **Decisión vigente (2 dic 2026, tras [investigacion-nichos.md](investigacion-nichos.md)): arrancamos con 2 canales.**
+> - **Canal A: "Historia oscura y absurda"** (formato lista con humor, estilo Kelevin/Chat History, mascota fija). Ejemplos: "The Most Miserable Jobs in History", "Fashion Trends That Actually Killed People", "Inventors Killed by Their Own Inventions", "The Dumbest Ways People Died in History", "Historical Scams That Actually Worked".
+> - **Canal B: "Lo más extremo y peligroso / ¿cuánto sobrevivirías?"** (ranking que va subiendo de intensidad y escenarios de supervivencia; tono curioso y serio). Ejemplos: "The Most Painful Venoms Ranked", "How Long Would You Survive as a Medieval Peasant?", "The Deadliest Places on Earth", "What Kills You First in Each Ocean Layer".
+> - Descartados por ahora: dinero animado (no funciona con canales pequeños) y el canal tipo Ink como canal entero (depende de un solo éxito); sus temas pueden aparecer como vídeos sueltos.
+>
+> Lo que sigue es el plan anterior de 3 canales, que se conserva como referencia.
 
 Proceso común a los tres: guion (Claude) → voz (Kokoro, gratis) → imágenes → montaje (FFmpeg) → miniatura con plantilla.
 Detalles de cada fórmula en [manual-ink.md](manual-ink.md).
