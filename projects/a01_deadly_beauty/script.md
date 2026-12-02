@@ -10,8 +10,8 @@
 
 ## Guion (en inglés, el idioma del canal)
 
-**[INTRO]**
-Today, if a beauty product hurts you, you leave a one-star review. For most of history, you just died, and then everyone bought more of it. People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire. And the worst part? Most of them knew something was a little off. They just looked too good to stop. So here are the beauty trends that slowly killed people, starting with the mildly terrible, and ending with a couple that, uncomfortably, aren't fully history yet.
+**[COLD OPEN, ráfaga de planos de 1–3 s]**
+In 1861, a nineteen-year-old girl in London died. By the end, even her vomit had turned green. Her crime? Making fake flowers look pretty. And she was not alone. People ate arsenic for better skin. Painted lead on their faces. Dropped poison into their eyes. Set themselves on fire at parties. And rubbed radioactive cream on their skin. All of it... just to look pretty. These are the beauty trends that slowly killed people.
 
 **[INTRO: WHAT YOU'LL SEE]**
 In this video, we're taking a trip through five thousand years of beauty. From the eyeliner of ancient Egypt, to Renaissance eye drops, Victorian arsenic, radioactive makeup, and X-ray salons. For each one, you will find out what people did, why on earth they did it, and what it actually did to their bodies. And stick around until the end, because the last two are still with us, and one of them was legally sold in stores until 2022.
@@ -56,9 +56,9 @@ So, problem solved in 1938, right? Laws, labels, safety, the end. Not quite. Rem
 And the last one isn't history at all. Remember mercury? The stuff that made hat makers shake? Mercury also lightens skin, by blocking the pigment your body makes. So, even today, there are illegal skin-lightening creams sold around the world, often online or without proper labels, that contain mercury. The World Health Organization has repeatedly warned about them. The mercury gets absorbed through the skin and can damage the kidneys and the nervous system, and it can even affect people living in the same house. Health agencies in the US, Europe and elsewhere still regularly find and seize these products. So, the next time someone says people in the past were so dumb for putting poison on their faces, maybe hold that thought. The poison is just better at hiding now.
 
 **[OUTRO]**
-So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. And as you just saw, we still do. We just do it with a few more labels, and we read even fewer of them. If you enjoyed this, hit that like button. It genuinely helps the channel more than you'd think. And subscribe for more dark and weird history like this. Let me know in the comments which trend you would have fallen for. Me? Definitely the arsenic wafers. They had 'safe' right there on the box. YouTube thinks you'll like this video next, so click it. See you there.
+So, lead around your eyes, deadly nightshade in them, more lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, radium on your lips, and X-rays on your legs. Humans will do absolutely anything to look good. And as you just saw, we still do. We just do it with a few more labels, and we read even fewer of them. If you enjoyed this, hit that like button. It genuinely helps the channel more than you'd think. And subscribe for more dark and weird history like this. Let me know in the comments which trend you would have fallen for. Me? Definitely the arsenic wafers. They had 'safe' right there on the box. This is our very first video, so subscribe so you don't miss the next one. Trust me, history gets a lot weirder than this. See you soon.
 
-*(Pantalla final de ~10 s para los elementos de YouTube: vídeo sugerido + botón de suscripción.)*
+*(Pantalla final de ~10 s solo con el botón de suscripción; cuando haya más vídeos, se añade el vídeo sugerido.)*
 
 ---
 
