@@ -8,6 +8,7 @@ Vídeos analizados:
 3. *What Did Ancient Humans Do When It Rained All Week?* (SD7XyG2wd1k): miniatura, storyboard y **transcripción completa**.
 4. *Why Are We the Only Human Species Left?* (OCr6NteWSQ8): miniatura, storyboard (100 fotogramas) y **transcripción completa**.
 5. *Historical Myths That Turned Out To Be Real*, de **Kelevin** (tJLOLp_6klg): miniatura, storyboard y transcripción completa.
+6. *Great People Who Weren't Good People*, de **Kelevin** (qgWAhuNiH6w): miniatura, storyboard y transcripción completa.
 
 Herramienta: `python3 -I pipeline/tools/analyze_ref.py <url> <carpeta>` descarga transcripción, miniatura y storyboard de cualquier vídeo de referencia.
 
@@ -119,7 +120,27 @@ Herramienta: `python3 -I pipeline/tools/analyze_ref.py <url> <carpeta>` descarga
 
 **Por qué importa para nosotros:** demuestra que **no hace falta la calidad de ilustración de Ink** para tener millones de visitas. Lo que engancha es el **guion (humor + datos sorprendentes)** y una **mascota reconocible**. Este estilo es casi **100 % reproducible con código**: mascota, fondos simples, tarjetas y rótulos. Las fotos y documentos reales tendrían que ser de dominio público (por ejemplo, Wikimedia Commons con licencia libre), y siempre hay que comprobar la licencia de cada uno.
 
-## 7. Cómo lo replicamos
+## 7. Vídeo 6: Kelevin, la fórmula "el lado oscuro de los ídolos"
+
+**Números:** 2.774 palabras, 15:40 min, **~177 palabras/min** (más pausado que Ink). Es un vídeo más antiguo del canal: confirma que la fórmula de humor + mascota funciona desde el principio.
+
+**Guion**
+- **Premisa contraintuitiva:** gente a la que todos admiran (Dr. Seuss, Einstein, Churchill, Walt Disney…) y su lado feo. La **disonancia** ("el de *Green Eggs and Ham*…") es el gancho.
+- **Arranca sin introducción**: "great people who did some not so great things… first up, Doctor Seuss". Cero segundos perdidos.
+- **Estructura de cada personaje:** por qué lo admiramos (1 frase) → "but here's the thing" → 2–3 hechos concretos con fecha o nombre (la carta de condiciones de Einstein a Mileva, la hambruna de Bengala de 1943, la huelga de animadores de 1941) → **chiste sarcástico tras cada hecho** ("nothing says marital bliss like a man too busy for affection but very concerned about dusting") → **cierre irónico que conecta con su obra famosa** ("a person's a person, no matter how small"; "for his workers this could not have been further from a fairy tale ending").
+- Matices para no pasarse: "some historians believe…", "was it personal growth or PR? We'll never know". **Importante en temas de personas reales:** solo hechos documentados, matizar lo dudoso y no inventar.
+- **Final:** CTA directo y con gracia: "YouTube thinks that you'll like this video next, so click it. Also subscribe."
+
+**Visual (aún más sencillo que el vídeo 5)**
+- Monigotes muy básicos: cabeza, pelo y palos, a veces con bigote o gafas para identificar al personaje.
+- Fondos de **habitación plana**: pared de color o con papel pintado + suelo; sala de juicio, despacho, campo verde.
+- La **mascota del sombrero** aparece sobre blanco junto a una **foto real** del personaje y su nombre en negrita ("GANDHI"), o junto a la **portada de un libro** como fuente.
+- Bocadillos y carteles con chiste ("Do it!", "AC is Dangerous!").
+- **Miniatura:** mascota + **2 caricaturas detalladas** de los famosos con cara seria + texto negro enorme "Worse Than You Think". Es la única pieza muy trabajada; el vídeo en sí es sencillísimo.
+
+**Lecciones para el canal de dinero (estilo Kelevin):** la misma fórmula sirve tal cual. Por ejemplo, "Rich People Who Lost Everything", "Famous Billionaires' Worst Money Decisions", "Money Myths That Turned Out True". Personas o mitos conocidos → el dato sorprendente → chiste → cierre irónico.
+
+## 8. Cómo lo replicamos
 
 | Tipo de escena | Cómo | Coste |
 |---|---|---|
