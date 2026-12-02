@@ -6,6 +6,7 @@ Vídeos analizados:
 1. *How Long Would You Survive in Every Era of Earth?* (aY9gD8_wQs4): miniatura y storyboard.
 2. *Your Entire Life as an Ancient Human* (m10wP37tWp4): miniatura y storyboard.
 3. *What Did Ancient Humans Do When It Rained All Week?* (SD7XyG2wd1k): miniatura, storyboard y **transcripción completa**.
+4. *Why Are We the Only Human Species Left?* (OCr6NteWSQ8): miniatura, storyboard (100 fotogramas) y **transcripción completa**.
 
 ---
 
@@ -61,10 +62,43 @@ Vídeos analizados:
 **Miniatura**
 - 2–3 palabras enormes en blanco con contorno ("RAINED ALL WEEK", "AT AGE 12?"), la escena más dramática o emotiva y el protagonista mirando a cámara con expresión exagerada.
 
-## 4. Cómo lo replicamos
+## 4. Vídeo 4: el formato "lista de capítulos" y el narrador sobre fondo blanco
+
+**Números:** 1.537 palabras, 8:04 min, **~191 palabras/min**, una imagen cada ~4,8 s (unas 100 imágenes).
+
+**Estructura (otra fórmula viral, distinta de la del vídeo 3):**
+1. **Apertura con misterio, no en segunda persona.** "For most of human history, we were not alone." Enseguida, **adelanta lo más raro** del vídeo como cebo: una especie de 1 metro de altura y otra conocida solo por *un hueso de un dedo*.
+2. **Pregunta abierta** que el vídeo promete responder: "What happened to everyone else?". Además **desmiente la respuesta fácil** ("not because we were the strongest, or the smartest").
+3. **Un capítulo por elemento** (Homo erectus → neandertales → denisovanos → Homo floresiensis), cada uno con el mismo mini-arco:
+   presentación → lo impresionante que eran (con cifras y comparaciones: "nuestra historia entera es una nota al pie al lado de la suya") → el giro de su declive → frase final seca ("Homo erectus was gone.").
+4. **Rompe un tópico** en cada capítulo ("neandertales = brutos" → "su cerebro era algo más grande que el nuestro"; lesiones "como jinetes de rodeo").
+5. **Respuesta final en dos tiempos:** desmonta la respuesta obvia (la inteligencia), da la respuesta matizada (redes que comparten conocimiento) y añade humildad ("we weren't destined to be the last one standing. We just happened to be.").
+6. **Cierre en espejo:** repite la frase del principio cambiada: "For most of human history, we were just one branch… Now, we're the only one left."
+
+**Lenguaje visual nuevo:**
+- **Narrador de palo sobre fondo blanco**, aproximadamente **1 de cada 4 imágenes**. Una figura sola y sin ropa que levanta el dedo, se encoge de hombros o señala, con una **nota manuscrita** al lado ("But as a living population", "100,000 to 60,000 years ago"). Sirve de puente entre ideas y es **muy barata de producir**.
+- Escenas de "científicos": bata blanca, lupa, microscopio, mesa con huesos, pantalla de ADN y bocadillos de diálogo con humor ("Just rocks!" / "No, ancient fossil!").
+- Objetos aislados sobre blanco (hacha de mano frente a cuchillo de carnicero, huesos y dientes sobre una mesa) y **comparaciones de tamaño** con regla.
+- Mapas antiguos tipo pergamino y mapas de línea con figuritas encima.
+- Infografías metáfora: el árbol genealógico con figuras en las ramas, el camino de huellas que lleva hasta una ciudad, un pergamino largo con la "vida" de Homo erectus.
+- Siluetas negras para lo desconocido (el denisovano del que no sabemos su aspecto).
+- **Miniatura:** personaje central confundido con los brazos abiertos, rodeado de las otras especies, que **miran fijamente a cámara**; texto amarillo de 2 palabras ("Why Us?").
+
+## 5. Patrones virales comunes (vídeos 3 y 4)
+
+- **Título en forma de pregunta** que todo el mundo se ha hecho alguna vez ("What did…", "Why are we…").
+- **Miniatura:** 2–3 palabras, una emoción clara en la cara del protagonista y una escena que se entiende en 1 segundo.
+- **Los primeros 30 segundos** ponen sobre la mesa el misterio y el cebo de lo más raro que se verá.
+- **Reenganche cada 45–60 s** con frases de transición ("here's where it gets interesting", "Now, let's talk about…").
+- **Un dato concreto o nombre propio cada 20–30 s.**
+- **Final en espejo** con la frase del principio, más una moraleja sobre *nosotros*.
+- Tono: divulgativo, serio pero cercano, con humor visual (no verbal) en las imágenes.
+
+## 6. Cómo lo replicamos
 
 | Tipo de escena | Cómo | Coste |
 |---|---|---|
+| Narrador sobre fondo blanco con nota manuscrita (~25 % del vídeo) | Código (plantilla) | 0 $ |
 | Tarjetas, diagramas, comparaciones, líneas temporales | Código (plantillas) | 0 $ |
 | Mapas | Código (formas de países) + chincheta y etiqueta | 0 $ |
 | Ilustraciones con personajes, luz y texturas | Generador de imágenes con IA + **hoja de personaje propia** como referencia para mantener la coherencia | ~0,02–0,04 $/imagen |
