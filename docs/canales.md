@@ -17,3 +17,27 @@ Reglas para que los canales no parezcan copias de sus referencias:
 - Personaje o mascota con un rasgo propio (color de ropa, accesorio).
 - Guion original: usar los vídeos de referencia solo para temas y estructura, nunca reescribir su guion.
 - Imágenes, fotos y capturas reales: solo de dominio público o con licencia libre comprobada.
+
+## Investigación de nichos (2 dic 2026)
+
+Muestra: los 15 primeros resultados de búsqueda en YouTube por formato (visitas totales de cada vídeo).
+
+| Formato buscado | Mediana de visitas | Vídeos >1M de 15 | Quién gana |
+|---|---|---|---|
+| **"How long would you survive in…"** | **1,67M** | **9** | Muchos canales distintos, también **pequeños** (Fossil 13,8M, Joe Bartolozzi 5,5M, BeyondTheBlue 3,9M): **el formato funciona solo** |
+| "What did ancient humans do…" | 0,59M | 5 | Kurzgesagt 24M, **Ink Explainer 19,5M**, Zenn 8,2M |
+| "Myths that turned out to be true" | 0,76M | 6 | Kelevin y otros |
+| "What happens to your body if you stop…" | 0,45M | 6 | Dominado por canales grandes (The Infographics Show, Insider) |
+| "Why do we procrastinate" (psicología) | 0,29M | 6 | TED-Ed y animadores |
+| "Daily life in ancient Rome" | 0,27M | 3 | Pocos dominan |
+| Dinero con monigotes ("why lottery winners go broke", "how rich people think") | baja | 0–1 | Solo The Infographics Show (9,6M); los canales pequeños de dinero animado **apenas tienen visitas** |
+
+**Conclusiones:**
+1. **El formato más fuerte para un canal nuevo es la supervivencia hipotética** ("¿Cuánto durarías en…?"): mediana de 1,7M y lo hacen viral canales pequeños, no solo los gigantes.
+2. **La vida de los humanos del pasado** ("¿qué hacían cuando…?") es el otro gran filón: es el nicho exacto de Ink.
+3. **Dinero animado:** paga mejor por visita (RPM alto), pero en formato monigote los canales pequeños apenas consiguen visitas. Si se mantiene, tiene que ir con el gancho de humor y "lado oscuro" de Kelevin, no como consejos.
+
+**Propuesta revisada:**
+- Canal 1 (estilo Ink): **"Humanos del pasado"**: vida cotidiana y supervivencia en la prehistoria y la historia ("What did ancient humans do when…", "Your entire life as a…").
+- Canal 2 (estilo Kelevin): **dinero con humor** ("Rich people who lost everything", "Money myths that turned out true"). Es el más arriesgado en visitas, pero el mejor en RPM.
+- Canal 3 (estilo propio): **"¿Cuánto sobrevivirías…?"**: escenarios de supervivencia (en cada era, en el océano profundo, en Marte, sin dormir, sin agua…). Absorbe el nicho de cuerpo humano y ciencia, porque explica qué le pasa a tu cuerpo en cada situación.
