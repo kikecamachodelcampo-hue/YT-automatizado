@@ -1,0 +1,58 @@
+# A01 — Beauty Trends That Slowly Killed People
+
+- **Canal:** A, "Historia oscura y absurda" (humor + mascota).
+- **Duración objetivo:** ~10 min. Unas 1.900 palabras a ~190 palabras/min (voz Kokoro a velocidad ~1,1).
+- **Miniatura:** mascota sonriente con la cara blanca de plomo y un espejo + texto negro gigante **"pretty deadly"**.
+- **Fórmula:** Kelevin (ver docs/manual-ink.md, secciones 6 y 7). Sin introducción larga, un chiste cada 2–4 frases, CTA dentro de un chiste y escalada hasta el final más fuerte.
+- **Rigor:** solo hechos documentados. Lo dudoso va matizado ("reportedly", "by some estimates").
+
+---
+
+## Guion (en inglés, el idioma del canal)
+
+**[INTRO]**
+Today, if a beauty product hurts you, you leave a one-star review. For most of history, you just died, and then everyone bought more of it. People have rubbed poison on their faces, dropped poison in their eyes, and wore dresses that were literally on fire. And the worst part? Most of them knew something was a little off. They just looked too good to stop. So here are the beauty trends that slowly killed people, starting with the mildly terrible, and ending with the one that changed the law.
+
+**[1. BELLADONNA EYE DROPS]**
+Renaissance Italy. Big, dark pupils are in. They make you look young, interested, maybe in love. Problem: you can't exactly flex your pupils on command. Solution: squeeze the juice of a plant called deadly nightshade straight into your eyeballs. It's right there in the name. Deadly. Nightshade. The Italians called it belladonna, "beautiful woman", which is a great example of branding over safety. It worked, too. The chemical inside, atropine, blows your pupils wide open. It also blurs your vision, makes your heart race, and with regular use it could seriously damage your eyes. So, you look gorgeous, you just can't see who you're looking gorgeous at. And here's the funny part. Doctors still use atropine to dilate your pupils today. They just use a tiny, controlled dose, and they don't call it beautiful woman juice.
+
+**[2. LEAD FACE PAINT]**
+Next up, the face. For centuries, the ideal skin in Europe was pale. Like, haven't-seen-the-sun-since-birth pale, because a tan meant you worked outside, and working outside meant you were poor. The fix was a cream called Venetian ceruse, white lead mixed with vinegar. You spread it on thick, and boom, porcelain doll. Queen Elizabeth the First is famously painted with that bright white face, and she's often said to have used it. Here's the catch. Lead eats your skin. So it caused blotches and scars. And how do you cover blotches and scars? With more lead. It's a subscription model. Speaking of which, subscribe, it's less toxic. Over time, users could lose hair, lose teeth, and slowly poison their brains. In 1760, the famous London beauty Maria Gunning, Countess of Coventry, died at just 27, and people at the time blamed her makeup. She was called a "victim of cosmetics". Which is a very elegant way to say the face cream got her.
+
+**[3. ARSENIC COMPLEXION WAFERS]**
+Fast forward to the Victorians. Still obsessed with pale skin, but now with science. Allegedly. Their answer was arsenic. Yes, the poison. The one from murder mysteries. In small doses, arsenic damages your blood vessels, which makes your skin look pale and almost see-through. So of course, someone put it in a snack. In the late 1800s, you could buy a product with the real name "Dr. Campbell's Safe Arsenic Complexion Wafers". The word "safe" is doing a lot of heavy lifting there. Ads promised a flawless complexion, and you just ate them like candy. The side effects included headaches, vomiting, and, eventually, being dead. People believed in it partly because of stories about peasants in Austria who ate arsenic regularly and supposedly looked great. Nobody stopped to ask how great they looked at their funerals.
+
+**[4. ARSENIC GREEN DRESSES]**
+And the arsenic didn't stop at food. In 1775, a chemist named Carl Scheele invented a stunning new green dye. Bright, rich, impossible to ignore. The secret ingredient? You guessed it. Arsenic. Suddenly, everything was green. Wallpaper, gloves, ball gowns, even fake flowers for your hair. Every time you danced, a little cloud of poison dust puffed off your dress. In 1862, a British magazine printed a cartoon of a skeleton inviting a lady to dance, called "The Arsenic Waltz". And it wasn't really a joke. The people who suffered most were the workers making this stuff. In 1861, a 19-year-old artificial flower maker in London, Matilda Scheurer, died after months of dusting arsenic green onto leaves. Her nails, her eyes, even her vomit had turned green. Her death made the newspapers, and slowly, people started asking whether looking fabulous was worth it. The answer took a while.
+
+**[5. CRINOLINE FIRES]**
+Now, the 1850s. The fashion is huge skirts. Not big. Huge. To get that shape, women wore the crinoline, a giant cage of steel hoops under the dress, sometimes almost two meters wide. Great for looking dramatic. Terrible for doors, stairs, sitting down, and existing near a fireplace. And in the 1800s, everything was near a fireplace. Candles, oil lamps, open hearths. One little spark, and the airy fabric over the cage went up in seconds, and because of the cage, you couldn't easily get close enough to put it out. By some estimates, thousands of women died this way in England alone. In 1871, two of Oscar Wilde's half-sisters died after one of their dresses caught fire at a party. The fashion of the time was, quite literally, flammable.
+
+**[6. MERCURY HATS]**
+The men didn't get away with it either. Fancy felt hats were the thing to wear, and to make felt, hat makers brushed animal fur with a solution of mercury. Then they breathed it in all day long. Mercury poisoning caused shaking, mood swings, memory loss, and serious paranoia. It got so common there was a name for it. In the US, the shakes were called "the Danbury shakes", after a big hat-making town in Connecticut. And you've probably heard the phrase "mad as a hatter". Historians still argue about whether that's exactly where it came from, but it fits a little too well. So, the guy wearing the hat looked classy. The guy who made the hat was slowly losing his mind.
+
+**[7. CORSETS, THE PLOT TWIST]**
+Okay, I know what you're thinking. Corsets. The ultimate deadly fashion, right? Squashed organs, broken ribs, women fainting every five minutes. Well, here's the twist. Most of that is exaggerated. Modern historians and costume researchers who actually test corsets say that, for most women, a normal everyday corset was about as uncomfortable as a tight pair of jeans. The scary X-rays and wild stories mostly came from extreme cases and from doctors and critics who hated the fashion. So, corsets? Mostly fine. Which, on this list, is the equivalent of a gold medal.
+
+**[8. RADIOACTIVE MAKEUP]**
+Then the 20th century showed up and discovered radioactivity. And people did what people do. They put it on their face. In the 1930s, a French brand called Tho-Radia sold creams and powders advertised with radium and thorium, promising to firm and brighten your skin. Radioactive glow, but make it marketing. Meanwhile in the US, there were the Radium Girls. Young women painting glowing numbers on watch dials with radium paint. They were told it was harmless, so for fun, some of them painted their nails and teeth with it to glow in the dark. And to keep their brushes pointy, they licked them. Years later, many of them developed horrible illnesses, including bone damage in their jaws. Several of them sued, and their case became one of the most important workers' rights battles in American history. They glowed. And then they fought back.
+
+**[9. LASH LURE, THE ONE THAT CHANGED THE LAW]**
+And finally, the trend that changed everything. In the 1930s, an American product called Lash Lure promised permanent dark eyelashes. No more mascara. Just dye your lashes once and you're done. Except the dye contained a chemical that caused horrific allergic reactions. Some women got painful blisters and ulcers around their eyes. Several were left blind. At least one woman died. And here's the scariest part. It was completely legal. At the time, there was no law in the US that said cosmetics had to be safe before you sold them. Lash Lure became one of the horror stories that pushed Congress to pass a new law in 1938, finally giving the government power to regulate cosmetics. So, every time you read a warning label on your makeup, that's partly thanks to the women who went blind trying to look pretty.
+
+**[OUTRO]**
+So, deadly nightshade in your eyes, lead on your face, arsenic in your snacks and your dresses, fire under your skirt, mercury in your hat, and radium on your lips. Humans will do absolutely anything to look good. Honestly, we still do. We just do it with a few more labels. Anyway, YouTube thinks you'll like this video next, so click it. And subscribe, before someone invents beauty trend number ten.
+
+---
+
+## Notas de verificación (para revisar antes de publicar)
+
+- Belladonna / atropina: uso cosmético renacentista documentado; "could seriously damage your eyes" va matizado.
+- Ceruse e Isabel I: "is often said to have used it" (no está probado del todo) ✔. Maria Gunning, 1760, 27 años, "victim of cosmetics" ✔.
+- Dr. Campbell's Safe Arsenic Complexion Wafers: producto real de finales del siglo XIX ✔. Los comedores de arsénico de Estiria (Austria) ✔, "supposedly".
+- Verde de Scheele, 1775 ✔. Viñeta "The Arsenic Waltz", Punch, 1862 ✔. Matilda Scheurer, 1861, 19 años ✔.
+- Incendios de crinolinas: "by some estimates, thousands" (la cifra exacta varía según la fuente) ✔. Emily y Mary Wilde, 1871 ✔.
+- Sombrereros, mercurio, "Danbury shakes" ✔. El origen de "mad as a hatter" está discutido → matizado ✔.
+- Corsés: consenso de historiadores modernos de que el peligro se exageró, matizado "for most women" ✔.
+- Tho-Radia (Francia, años 30) ✔. Radium Girls (US Radium Corporation, demanda y acuerdo de 1928) ✔.
+- Lash Lure (1933): varias mujeres ciegas y al menos una muerta ✔. Ley Federal de Alimentos, Medicamentos y Cosméticos de 1938 ✔.
