@@ -1,0 +1,9 @@
+{
+  "name": "yt-pipeline",
+  "private": true,
+  "dependencies": {
+    "@fontsource/architects-daughter": "*",
+    "@fontsource/permanent-marker": "*",
+    "roughjs": "^4.6.6"
+  }
+}
