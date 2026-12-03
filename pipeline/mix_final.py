@@ -27,6 +27,7 @@ def main():
     ap.add_argument('--music-gain', type=float, default=0.07)
     ap.add_argument('--out', default='video_final.mp4')
     ap.add_argument('--limit', type=int, default=0, help='only the first N scenes (for previews)')
+    ap.add_argument('--sfx', default='all', help="'all', 'none' or comma list of effect names to keep")
     a = ap.parse_args()
     out = os.path.join(os.path.abspath(a.project), 'out'); anim = os.path.join(out, 'anim')
     meta = json.loads(subprocess.check_output(['node', '-e', f"console.log(JSON.stringify(require({json.dumps(os.path.join(os.path.abspath(a.project), 'scenes.js'))}).map(s=>({{id:s.id,cut:s.cut||null}}))))"]))
@@ -49,6 +50,7 @@ def main():
             for e in events:
                 if e['t'] > d - 0.05: continue
                 k = e['type']
+                if a.sfx == 'none' or (a.sfx != 'all' and k not in a.sfx.split(',')): continue
                 if k not in cache: cache[k] = load(os.path.join(HERE, 'assets', 'sfx', f'{k}.wav'))
                 clip = cache[k] * SFX_GAIN.get(k, 0.3); s = int((t0 + e['t']) * SR)
                 fx[s:s + len(clip)] += clip[: max(0, n - s)]
@@ -68,7 +70,7 @@ def main():
     lst = os.path.join(out, 'anim_list.txt'); open(lst, 'w').write('\n'.join(f"file 'anim/{i}.mp4'" for i in ids))
     video = os.path.join(out, a.out)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', wav, '-map', '0:v', '-map', '1:a',
-                    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', video], check=True)
+                    '-vf', 'eq=contrast=1.06:saturation=1.08:gamma=0.98,colorbalance=rs=0.02:bs=-0.03', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', video], check=True)
     print('video:', video, f'{total:.1f}s', 'sfx events mixed:', sum(len(json.load(open(os.path.join(anim, f'{i}.sfx.json')))['events']) for i in ids if os.path.exists(os.path.join(anim, f'{i}.sfx.json'))))
 
 

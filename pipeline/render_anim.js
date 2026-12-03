@@ -10,17 +10,18 @@ const ROOT = __dirname;
 const args = process.argv.slice(2);
 const proj = path.resolve(args.shift());
 let fps = 24, audioDir = path.join(proj, 'out', 'audio');
-const only = [];
+const only = []; let noArt = false;
 while (args.length) {
   const a = args.shift();
   if (a === '--fps') fps = +args.shift();
+  else if (a === '--no-art') noArt = true;
   else if (a === '--audio-from') audioDir = path.join(path.resolve(args.shift()), 'out', 'audio');
   else only.push(a);
 }
 const PAUSE = 0.25;
 const scenes = require(path.join(proj, 'scenes.js'));
-const outDir = path.join(proj, 'out', 'anim'); fs.mkdirSync(outDir, { recursive: true });
-const lib = ['draw.js', 'ink.js', 'kit_a.js', 'kit_anim.js', 'kit_live.js'].map((f) => fs.readFileSync(path.join(ROOT, 'lib', f), 'utf8')).join('\n');
+const outDir = path.join(proj, 'out', process.env.ANIM_DIR || 'anim'); fs.mkdirSync(outDir, { recursive: true });
+const lib = ['draw.js', 'ink.js', 'kit_a.js', 'kit_hq.js', 'kit_anim.js', 'kit_live.js', 'kit_art.js'].map((f) => fs.readFileSync(path.join(ROOT, 'lib', f), 'utf8')).join('\n');
 const rough = fs.readFileSync(require.resolve('roughjs/bundled/rough.js', { paths: [ROOT] }), 'utf8');
 const font = (pkg, file) => fs.readFileSync(path.join(ROOT, 'node_modules', '@fontsource', pkg, 'files', file)).toString('base64');
 const HAND = font('architects-daughter', 'architects-daughter-latin-400-normal.woff2');
@@ -46,12 +47,12 @@ function wavDur(f) { return +execFileSync('ffprobe', ['-v', 'error', '-show_entr
       <svg id="s" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg"></svg>
       <script>${rough}</script><script>${lib}
       const __draw = (${fn});
-      window.frame = (t) => { const s = document.getElementById('s'); s.innerHTML = ''; init(s); _gid = 0; seedRandom(12345); window.T = t; const z = window.__cam || 1; const seg = window.__dur > 4 ? Math.floor(t / 2.4) : 0; const punch = seg % 2 === 1; const [fx, fy] = window.__focus || [960, 600]; const st = () => scaled(960, 540, 1.05 + 0.01 * t * z, () => moved(Math.max(-40, Math.min(40, window.__pan * t * 3)), 0, () => __draw(t))); if (punch) scaled(fx, fy, 1.22, st); else st(); };
+      window.frame = (t) => { const s = document.getElementById('s'); s.innerHTML = ''; init(s); _gid = 0; seedRandom(12345); window.T = t; const z = window.__cam || 1; const seg = window.__dur > 4 ? Math.floor(t / 2.4) : 0; const punch = seg % 2 === 1; const [fx, fy] = window.__focus || [960, 600]; const st = () => scaled(960, 540, 1.05 + 0.01 * t * z, () => moved(Math.max(-40, Math.min(40, window.__pan * t * 3)), 0, () => __draw(t))); window.ART = !window.__noArt; window.HQ = window.ART; if (window.ART) { artDefs(); const root = el('g', {}); const prev = target; target = root; try { if (punch) scaled(fx, fy, 1.22, st); else st(); } finally { target = prev; } artOverlay(); } else { if (punch) scaled(fx, fy, 1.22, st); else st(); } };
       Promise.all([document.fonts.load('40px HAND'), document.fonts.load('40px MARK')]).then(() => { window.__ready = 1; });
       </script></body></html>`);
     await page.waitForFunction('window.__ready === 1');
     const idx = scenes.indexOf(sc);
-    await page.evaluate(([i, d, f]) => { window.__pan = (i % 3) - 1; window.__cam = i % 2 ? 1 : -0.5; window.__dur = d; window.__focus = f; }, [idx, dur, sc.focus || null]);
+    await page.evaluate(([i, d, f, na]) => { window.__pan = (i % 3) - 1; window.__cam = i % 2 ? 1 : -0.5; window.__dur = d; window.__focus = f; window.__noArt = na; }, [idx, dur, sc.focus || null, noArt]);
     const clip = path.join(outDir, `${sc.id}.mp4`);
     const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
       ...(hasAudio ? ['-i', wav, '-af', 'apad'] : ['-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono']),
