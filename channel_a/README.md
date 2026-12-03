@@ -1,7 +1,7 @@
-# Canal A: History Hurts
+# Canal A: Yesteryuck
 
-- **Nombre:** History Hurts (antes se pensó "Terribly Historic")
-- **Identificador (handle):** @HistoryHurtsYT (creado el 3 dic 2026; @HistoryHurts estaba reservado)
+- **Nombre:** Yesteryuck (yesteryear + yuck). Antes "History Hurts": descartado el 3 dic 2026 porque hay 8+ canales con ese nombre; "Yesteryuck" no tenía ningún canal
+- **Identificador (handle):** @Yesteryuck (cambiar desde @HistoryHurtsYT; el canal se creó el 3 dic 2026)
 - **Avatar:** `branding/avatar_800.png` · **Banner:** `branding/banner_2560x1440.png`
 - **Idioma de los vídeos:** inglés · **Categoría:** Educación (Education)
 
@@ -10,7 +10,7 @@
 ```
 The worst ideas humans ever had, explained with stick figures.
 
-History Hurts is a channel about the dark, weird and surprisingly funny side of history. The bad decisions, strange habits and terrible ideas that real people lived with, and the people who learned the hard way, so you don't have to.
+Yesteryuck is a channel about the dark, weird and surprisingly funny side of history. The bad decisions, strange habits and terrible ideas that real people lived with, and the people who learned the hard way, so you don't have to.
 
 Every story is based on real historical sources and turned into a short animated explainer with a bit of dark humour. No boring lectures, just the parts of history your teachers skipped.
 
@@ -41,7 +41,7 @@ dark history, weird history, history explained, animated history, history facts,
 
 1. Entra en YouTube con la cuenta de Google que quieras usar → foto de perfil → **Crear un canal**.
    (Recomendado: crearlo como **cuenta de marca**, para poder añadir más administradores más adelante.)
-2. Nombre: **History Hurts**. Identificador: **@HistoryHurtsYT**.
+2. Nombre: **Yesteryuck**. Identificador: **@Yesteryuck**.
 3. Sube el avatar y el banner de `branding/`.
 4. YouTube Studio → **Personalización → Información básica**: pega la descripción.
 5. YouTube Studio → **Configuración → Canal**: país, palabras clave y **Funciones avanzadas → verificar con el teléfono**. Sin esa verificación no se pueden subir **miniaturas personalizadas** ni vídeos de más de 15 minutos.

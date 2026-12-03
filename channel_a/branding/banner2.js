@@ -20,11 +20,11 @@ module.exports = [
     // mascot points at the title
     mascot(475, 690, 300, { pose: 'point', mood: 'happy' });
     // title
-    const t1 = text(1075, 520, 'HISTORY', 128, { font: 'MARK', color: '#f7ecd4', spacing: 0, anchor: 'end' });
-    const t2 = text(1105, 520, 'HURTS', 128, { font: 'MARK', color: '#e0443e', spacing: 0, anchor: 'start' });
+    const t1 = text(1050, 525, 'YESTER', 140, { font: 'MARK', color: '#f7ecd4', spacing: 0, anchor: 'end' });
+    const t2 = text(1070, 525, 'YUCK', 140, { font: 'MARK', color: '#e0443e', spacing: 0, anchor: 'start' });
     [t1, t2].forEach((t) => { t.setAttribute('stroke', '#120e16'); t.setAttribute('stroke-width', 14); t.setAttribute('paint-order', 'stroke'); });
-    rawLine([[690, 560], [1480, 552]], { stroke: '#e0443e', width: 6 });
-    text(1085, 610, 'the worst ideas humans ever had, explained', 40, { color: '#2a1a10', spacing: 1 });
+    rawLine([[650, 560], [1440, 552]], { stroke: '#e0443e', width: 6 });
+    text(1045, 610, 'the worst ideas humans ever had, explained', 40, { color: '#2a1a10', spacing: 1 });
     // right (desktop only): crinoline on fire, skeleton, radium
     lady(1700, 690, 290, { style: 'crinoline', dress: '#cfe0f0', hairColor: '#7a4a22', mood: 'scared', onFire: true });
     skeleton(1870, 690, 290, {});
