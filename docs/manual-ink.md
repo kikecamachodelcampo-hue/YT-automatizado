@@ -173,3 +173,10 @@ Analizados: *How Long You'd Last in Every Prehistoric Era* (Fossil, 13,8M, trans
 | Ilustraciones con personajes, luz y texturas | Generador de imágenes con IA + **hoja de personaje propia** como referencia para mantener la coherencia | ~0,02–0,04 $/imagen |
 
 Su nivel de ilustración (texturas, luz de hoguera, lluvia, expresiones finas) **es de IA**: con código se acerca, pero no se iguala. La vía profesional es la mixta.
+
+## 10. Día 2: miniaturas de Ink Explainer / Ink Story (solo miniatura; YouTube bloqueó la transcripción y los fotogramas)
+
+- *The Real Reason Humans Started Wearing Clothes* (UuES_JDWBIo): **su primer vídeo, 400k visitas**. La miniatura es **muy sencilla**: fondo blanco, cavernícola de palo con túnica de leopardo y pelo de pincho, cueva gris, hoguera, flecha negra y "WHY CLOTHES?" en negro, a mano. **Su primer éxito no dependió de una ilustración compleja**: le bastó un tema con mucha curiosidad y una imagen limpia.
+- *Why Ancient Humans Were The Most TERRIFYING Animal Alive* (xmQk_oLVau0): primer plano de una cara exagerada (sonrisa psicópata, ojos desorbitados), sangre, cielo azul plano y texto **amarillo enorme con contorno negro** ("BORN TO KILL?").
+- *What Did WW2 Soldiers Actually Do All Day?* (z4DB1tppFU8), canal hermano **Ink Story**: **mismo formato** ("What did X actually do all day?") aplicado a otra época. Soldado relajado con los ojos cerrados (contraste con "NO FIGHTING") y escena detallada al fondo.
+- **Patrón:** su estilo fue evolucionando de dibujo sencillo (primer vídeo) a ilustración detallada hecha con IA (los recientes). El formato de título ganador se repite en canales nuevos.
