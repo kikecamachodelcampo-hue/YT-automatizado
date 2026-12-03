@@ -180,3 +180,20 @@ Su nivel de ilustración (texturas, luz de hoguera, lluvia, expresiones finas) *
 - *Why Ancient Humans Were The Most TERRIFYING Animal Alive* (xmQk_oLVau0): primer plano de una cara exagerada (sonrisa psicópata, ojos desorbitados), sangre, cielo azul plano y texto **amarillo enorme con contorno negro** ("BORN TO KILL?").
 - *What Did WW2 Soldiers Actually Do All Day?* (z4DB1tppFU8), canal hermano **Ink Story**: **mismo formato** ("What did X actually do all day?") aplicado a otra época. Soldado relajado con los ojos cerrados (contraste con "NO FIGHTING") y escena detallada al fondo.
 - **Patrón:** su estilo fue evolucionando de dibujo sencillo (primer vídeo) a ilustración detallada hecha con IA (los recientes). El formato de título ganador se repite en canales nuevos.
+
+## 11. Cómo llegaron a su nivel: el camino completo de Ink Explainer (22 vídeos, en orden)
+
+| # | Vídeo | Visitas | Lección |
+|---|---|---|---|
+| 1 | The Real Reason Humans Started Wearing Clothes (6,7 min) | 0,41M | Primer vídeo: dibujo sencillo, tema de curiosidad universal → ya funcionó |
+| 2–4 | IKEA Effect / early humans sick / life speeds up | 0,03–0,18M | **Probaron temas fuera del nicho y fallaron** |
+| 5–11 | Alcohol, weed, only human species, travel, rain, winter | 0,8–2,0M | **Volvieron a "Ancient Humans" y encadenaron éxitos** |
+| 12 | How Humans Accidentally Invented Guns | 0,09M | Otra vez fuera del nicho → fracaso |
+| 14 | **What Did Ancient Humans Actually Do All Day?** | **19M** | El gran éxito llega en el vídeo 14, tras repetir su fórmula |
+| 15–22 | Pleasure, predators, night, Africa, ADHD… | 0,05–1,7M | Las secuelas del gran éxito ("…do all night?") rinden mucho menos; "How long would you survive" (21 min) sí funcionó |
+
+- **Con "Ancient Humans" en el título: mediana 0,75M. Sin esas palabras: 0,14M (5 veces menos).** → Encontrar *la palabra clave del canal* y repetirla.
+- La duración creció de ~6 min a 11–21 min a medida que crecía el canal.
+- Después crearon un canal hermano, **Ink Story** (II Guerra Mundial), copiando su fórmula: "POV: You Are a Soldier in WW2" (0,56M en su primer vídeo), y "What Did WW2 Soldiers Actually Do All Day?" llegó a 1,2M.
+
+**Para nosotros:** (1) no dispersarse: todos los vídeos del canal A dentro de "historia oscura y absurda" y con una palabra clave fija en el título; (2) contar con que el gran éxito puede tardar más de 10 vídeos; (3) cuando un título funcione, reutilizar la fórmula en otra época o tema.
