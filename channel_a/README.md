@@ -1,7 +1,7 @@
-# Canal A: Terribly Historic
+# Canal A: History Hurts
 
-- **Nombre:** Terribly Historic
-- **Identificador (handle):** @TerriblyHistoric (libre el 3 dic 2026; alternativas libres: @HistoryHurts, @PastWasDeadly, @GrimHistoryDoodles)
+- **Nombre:** History Hurts (antes se pensó "Terribly Historic")
+- **Identificador (handle):** @HistoryHurts (libre el 3 dic 2026; alternativas libres: @TheBadOldDays, @NotSoGoodOldDays, @BadIdeasOfHistory)
 - **Avatar:** `branding/avatar_800.png` · **Banner:** `branding/banner_2560x1440.png`
 - **Idioma de los vídeos:** inglés · **Categoría:** Educación (Education)
 
@@ -36,7 +36,7 @@ dark history, weird history, history explained, animated history, history facts,
 
 1. Entra en YouTube con la cuenta de Google que quieras usar → foto de perfil → **Crear un canal**.
    (Recomendado: crearlo como **cuenta de marca**, para poder añadir más administradores más adelante.)
-2. Nombre: **Terribly Historic**. Identificador: **@TerriblyHistoric**.
+2. Nombre: **History Hurts**. Identificador: **@HistoryHurts**.
 3. Sube el avatar y el banner de `branding/`.
 4. YouTube Studio → **Personalización → Información básica**: pega la descripción.
 5. YouTube Studio → **Configuración → Canal**: país, palabras clave y **Funciones avanzadas → verificar con el teléfono**. Sin esa verificación no se pueden subir **miniaturas personalizadas** ni vídeos de más de 15 minutos.
