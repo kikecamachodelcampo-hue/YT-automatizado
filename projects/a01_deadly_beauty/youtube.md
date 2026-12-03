@@ -28,7 +28,7 @@ For most of history, looking good could slowly kill you. Lead face paint, arseni
 12:03 #13 Mercury creams
 12:52 Outro
 
-*(Tiempos reales del vídeo final v3, 13:56. Pantalla final en los últimos ~10 s: añadir ahí en YouTube Studio el elemento "Suscribirse".)*
+*(Tiempos reales del vídeo final v4 "efectos suaves", el elegido para subir, 13:56. Pantalla final en los últimos ~10 s: añadir ahí en YouTube Studio el elemento "Suscribirse".)*
 
 Sources & further reading:
 - Tapsoba et al. (2010), "Finding out Egyptian gods' secret using analytical chemistry", Analytical Chemistry: lead compounds in ancient Egyptian eye makeup
