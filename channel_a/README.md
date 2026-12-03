@@ -7,9 +7,26 @@
 
 ## Descripción del canal (copiar y pegar)
 
-History's worst ideas, deadliest trends and weirdest decisions, explained with stick figures and bad jokes.
-Poison makeup, exploding fashion, doctors who made things worse, and the people who learned the hard way, so you don't have to.
-New dark & weird history every week.
+The worst ideas humans ever had, explained with stick figures.
+Deadly trends, insane jobs, terrible medicine, failed inventions, cursed royals and the weird ways people used to live (and die).
+Real history, dark jokes, and the people who learned the hard way, so you don't have to.
+New video every week.
+
+## De qué va el canal
+
+Historia oscura y absurda contada con humor: las peores ideas, costumbres y decisiones de la humanidad. Formato de lista o recorrido
+cronológico, 12–15 min, narrador + mascota (gafas redondas y bufanda roja). Palabras clave fijas en los títulos ("Slowly Killed",
+"Worst", "Deadliest", "Medieval"/"Victorian"), siguiendo la lección de Ink Explainer: una fórmula repetida, sin dispersarse.
+
+Primeros vídeos previstos:
+1. Beauty Trends That Slowly Killed People (hecho)
+2. The Worst Jobs in History (That People Actually Did)
+3. Medical Treatments That Did More Harm Than Good
+4. Victorian Things That Were Secretly Trying to Kill You
+5. Medieval Punishments That Were Weirdly Creative
+6. Inventions That Killed Their Own Inventors
+7. Royal Habits That Were Absolutely Disgusting
+8. Foods People Used to Eat That Would Horrify You
 
 ## Palabras clave del canal
 
