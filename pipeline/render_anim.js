@@ -47,12 +47,12 @@ function wavDur(f) { return +execFileSync('ffprobe', ['-v', 'error', '-show_entr
       <svg id="s" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg"></svg>
       <script>${rough}</script><script>${lib}
       const __draw = (${fn});
-      window.frame = (t) => { const s = document.getElementById('s'); s.innerHTML = ''; init(s); _gid = 0; seedRandom(12345); window.T = t; const z = window.__cam || 1; const seg = window.__dur > 4 ? Math.floor(t / 2.4) : 0; const punch = seg % 2 === 1; const [fx, fy] = window.__focus || [960, 600]; const st = () => scaled(960, 540, 1.05 + 0.01 * t * z, () => moved(Math.max(-40, Math.min(40, window.__pan * t * 3)), 0, () => __draw(t))); window.ART = !window.__noArt; window.HQ = window.ART; if (window.ART) { artDefs(); const root = el('g', {}); const prev = target; target = root; try { if (punch) scaled(fx, fy, 1.22, st); else st(); } finally { target = prev; } artOverlay(); } else { if (punch) scaled(fx, fy, 1.22, st); else st(); } };
+      window.frame = (t) => { const s = document.getElementById('s'); s.innerHTML = ''; init(s); _gid = 0; seedRandom(12345); window.T = t; const z = window.__cam || 1; const seg = (window.__dur > 4 && !window.__static) ? Math.floor(t / 2.4) : 0; const punch = seg % 2 === 1; const [fx, fy] = window.__focus || [960, 600]; const st = () => window.__static ? __draw(t) : scaled(960, 540, 1.05 + 0.01 * t * z, () => moved(Math.max(-40, Math.min(40, window.__pan * t * 3)), 0, () => __draw(t))); window.ART = !window.__noArt; window.HQ = window.ART; if (window.ART) { artDefs(); const root = el('g', {}); const prev = target; target = root; try { if (punch) scaled(fx, fy, 1.22, st); else st(); } finally { target = prev; } artOverlay(); } else { if (punch) scaled(fx, fy, 1.22, st); else st(); } };
       Promise.all([document.fonts.load('40px HAND'), document.fonts.load('40px MARK')]).then(() => { window.__ready = 1; });
       </script></body></html>`);
     await page.waitForFunction('window.__ready === 1');
     const idx = scenes.indexOf(sc);
-    await page.evaluate(([i, d, f, na]) => { window.__pan = (i % 3) - 1; window.__cam = i % 2 ? 1 : -0.5; window.__dur = d; window.__focus = f; window.__noArt = na; }, [idx, dur, sc.focus || null, noArt]);
+    await page.evaluate(([i, d, f, na, st]) => { window.__pan = (i % 3) - 1; window.__cam = i % 2 ? 1 : -0.5; window.__dur = d; window.__focus = f; window.__noArt = na; window.__static = st; }, [idx, dur, sc.focus || null, noArt, !!sc.static]);
     const clip = path.join(outDir, `${sc.id}.mp4`);
     const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
       ...(hasAudio ? ['-i', wav, '-af', 'apad'] : ['-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono']),

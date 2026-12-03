@@ -210,7 +210,7 @@ S('o07', "If you enjoyed this, hit that like button. It genuinely helps the chan
 S('o08', 'And subscribe for more dark and weird history like this.', function () { bgWhite(); mascot(560, GY, 560, { pose: 'cheer', mood: 'happy' }); subscribeBtn(1250, 520, 1.6); paperGrain(0.04); });
 S('o09', 'Let me know in the comments which trend you would have fallen for.', function () { bgWhite(); commentBox(1150, 520, 1.3, 'I would totally eat the wafers...'); mascot(450, GY, 520, { pose: 'point', mood: 'happy' }); paperGrain(0.04); });
 S('o10', "Me? Definitely the arsenic wafers. They had 'safe' right there on the box.", function () { bgWhite(); waferBox(650, 760, 1.4); mascot(1350, GY, 600, { pose: 'hold', mood: 'happy', flip: true }); wafer(1180, 640, 1.3); paperGrain(0.04); });
-S('o11', "This is our very first video, so subscribe so you don't miss the next one. Trust me, history gets a lot weirder than this. See you soon.", function () { endScreen(); }, { hold: 8 });
+S('o11', "This is our very first video, so subscribe so you don't miss the next one. Trust me, history gets a lot weirder than this. See you soon.", function () { endScreen(); }, { hold: 8, static: true });
 
 // hand-animated key scenes (draw(t)) override the static drawing for the same id
 const O = require('./anim_overrides.js');
