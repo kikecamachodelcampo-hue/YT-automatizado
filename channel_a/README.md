@@ -10,16 +10,9 @@
 ```
 The worst ideas humans ever had, explained with stick figures.
 
-Welcome to History Hurts: dark, weird and surprisingly funny history. We dig up the deadly trends, insane jobs, terrible medicine, failed inventions, cursed royals and bizarre habits that real people actually lived with (and sometimes died from).
+History Hurts is a channel about the dark, weird and surprisingly funny side of history. The bad decisions, strange habits and terrible ideas that real people lived with, and the people who learned the hard way, so you don't have to.
 
-On this channel you'll find:
-☠️ Beauty and fashion trends that slowly killed people
-⚗️ Medical "cures" that did more harm than good
-🔨 The worst jobs in history
-👑 Kings, queens and their very questionable decisions
-💡 Inventions that backfired on their own inventors
-
-Every story is researched from real historical sources, then turned into a fast, animated explainer with a little dark humour. No boring lectures, just the parts of history your teachers skipped.
+Every story is based on real historical sources and turned into a short animated explainer with a bit of dark humour. No boring lectures, just the parts of history your teachers skipped.
 
 New videos every week. Subscribe and find out how lucky you are to be alive today.
 ```
